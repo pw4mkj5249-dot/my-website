@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عز — AI | مدرب القدرات الشخصي</title>
+<meta name="claude:search" content="تطبيق عربي لتدريب الطلاب على اختبار القدرات (الكمي واللفظي): خطة يومية، مؤقت دراسة، بنك أسئلة، تتبع الأخطاء، ومدرس ذكي للمحادثة. بتصميم أخضر هادئ يدعم الوضعين الفاتح والداكن. يشبه تطبيقات مذاكرة الاختبارات المحوسبة.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f4;--sf:#fff;--tx:#14231c;--mu:#5b6b63;--ac:#0d6b4f;--ac2:#e6f2ec;--bd:#d5e0da;--bad:#b3261e;--ok:#1b7f3b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--sf:#18231d;--tx:#e8f1ec;--mu:#9bb0a5;--ac:#4cc79b;--ac2:#1d3329;--bd:#2a3c33;--bad:#ff8a80;--ok:#6fdc8c}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Tajawal,Tahoma,sans-serif;padding-bottom:84px}
+main{max-width:760px;margin:auto;padding:14px}
+h1{font-size:1.5rem;margin:6px 0 2px;font-weight:800}h2{font-size:1.15rem;margin:0 0 8px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:0 0 12px}
+.mu{color:var(--mu);font-size:.9rem}.big{font-size:2rem;font-weight:800;color:var(--ac)}
+button,select,input,textarea{font:inherit;color:var(--tx)}
+button{background:var(--ac);color:var(--bg);border:0;border-radius:10px;padding:9px 14px;margin:3px 0 3px 6px;cursor:pointer;font-weight:700}
+button.g{background:var(--ac2);color:var(--ac)}button.r{background:var(--bad);color:#fff}
+button:disabled{opacity:.4}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+input,select,textarea{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:8px;width:100%;margin:3px 0 8px}
+input[type=range]{padding:0}
+.opt{display:block;width:100%;text-align:right;background:var(--bg);color:var(--tx);border:1px solid var(--bd);margin:6px 0}
+.opt.x{opacity:.4;text-decoration:line-through}.opt.c{background:var(--ac2);border-color:var(--ok)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row>div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.row b{display:block;font-size:1.25rem}
+.bar{height:8px;background:var(--bd);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.tm{font-size:3.2rem;font-weight:800;text-align:center;direction:ltr;color:var(--ac)}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:8px;padding:0 8px;font-size:.85rem;margin-left:4px}
+nav{position:fixed;inset:auto 0 0 0;background:var(--sf);border-top:1px solid var(--bd);display:flex;overflow-x:auto;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));gap:4px;z-index:5}
+nav button{flex:0 0 auto;background:transparent;color:var(--mu);margin:0;padding:8px 12px}nav button.on{background:var(--ac2);color:var(--ac)}
+li{margin:4px 0}ul{padding-inline-start:20px;margin:6px 0}
+.hero{background:linear-gradient(135deg,#1a1440,#0d1b3d);color:#ecebff;border-radius:20px;padding:18px;margin:0 0 12px;box-shadow:0 8px 24px rgba(40,30,120,.25);position:relative;overflow:hidden}
+.hero h1{font-size:1.55rem;margin:8px 0 4px}.hero p{color:#b9b7e6;margin:0 0 10px}
+.ai{display:inline-block;background:rgba(124,108,255,.22);border:1px solid rgba(160,150,255,.5);color:#d6d2ff;border-radius:99px;padding:1px 12px;font-size:.8rem;font-weight:700}
+.orb{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a99cff,#5b6cff 60%,#2b2f8f);display:grid;place-items:center;color:#fff;font-size:1.3rem;margin:10px 0;box-shadow:0 0 18px rgba(124,108,255,.55);animation:pls 3s ease-in-out infinite}
+@keyframes pls{50%{box-shadow:0 0 28px rgba(124,108,255,.85);transform:scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}}
+.hero button{background:#7c6cff;color:#fff;transition:transform .15s}.hero button:active{transform:scale(.97)}.hero button.g2{background:transparent;border:1px solid rgba(160,150,255,.6);color:#d6d2ff}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 12px}.fx div{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:10px;box-shadow:0 2px 8px rgba(0,0,0,.06);transition:transform .15s}.fx div:hover{transform:translateY(-2px)}
+button.zero{width:100%;background:linear-gradient(90deg,#6b5cff,#3b82f6);color:#fff;font-size:1.1rem;padding:13px;margin:0 0 12px;box-shadow:0 6px 16px rgba(80,90,255,.3)}
+#toast{position:fixed;inset:auto 12px calc(90px + env(safe-area-inset-bottom,0px)) 12px;max-width:460px;margin:auto;background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:12px;z-index:20;text-align:center;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<main id="main"></main>
+<nav id="nav"></nav>
+<script>
+let _tt;function toast(m){let e=document.getElementById('toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e)}e.textContent=m;e.classList.add('on');clearTimeout(_tt);_tt=setTimeout(()=>e.classList.remove('on'),3500)}
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const K='azm_v1',td=(d=new Date())=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+let S={start:null,mins:180,split:120,sess:[],ans:[],mis:[],lib:[],done:{},delay:[],lvl:{},hard:false,app:0};
+try{const r=localStorage.getItem(K);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const dayNo=()=>S.start?Math.floor((new Date(td())-new Date(S.start))/864e5)+1:0;
+const fmt=s=>{s=Math.floor(s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const QT=['العمليات الحسابية','الضرب والقسمة','الكسور','النسب','النسبة المئوية','المتوسط','المسائل اللفظية','الهندسة','البيانات','الاحتمالات'];
+const PH=['','تأسيس المهارات الأساسية','تثبيت المهارات والتدريب المتدرج','تدريب مختلط ورفع الدقة والسرعة','المحاكاة والمراجعة النهائية'];
+const ph=d=>d<=14?1:d<=28?2:d<=42?3:4;
+const ET=['ضعف تأسيس','سوء فهم السؤال','خطأ حسابي','نسيان قاعدة','استعجال','ضيق الوقت','تخمين'];
+const RS=['تعب','نسيت','انشغلت','ما عرفت من وين أبدأ','ملل','ظرف طارئ'];
+// بنك أسئلة محلي تجريبي — [id,مادة,موضوع,مستوى,سؤال,خيارات,الصحيح,تلميح,شرح]
+const B=[
+['a1','ك','العمليات الحسابية',1,'7 × 8 = ؟',['54','56','64','48'],1,'7×7=49 ثم زد 7.','7×8=56.'],
+['a2','ك','العمليات الحسابية',1,'156 + 278 = ؟',['424','434','444','334'],1,'اجمع الآحاد أولًا: 6+8=14 واحمل 1.','156+278=434.'],
+['a3','ك','الضرب والقسمة',1,'144 ÷ 12 = ؟',['11','12','14','13'],1,'فكر: أي عدد × 12 = 144؟','12×12=144.'],
+['a4','ك','الضرب والقسمة',2,'23 × 14 = ؟',['312','322','332','342'],1,'23×10 ثم 23×4 واجمعهما.','230+92=322.'],
+['a5','ك','الكسور',1,'1/2 + 1/4 = ؟',['2/6','3/4','1/4','2/4'],1,'وحّد المقامات إلى 4.','2/4+1/4=3/4.'],
+['a6','ك','الكسور',2,'3/5 من 40 = ؟',['20','24','25','16'],1,'اقسم 40 على 5 ثم اضرب في 3.','40÷5=8، 8×3=24.'],
+['a7','ك','الكسور',3,'2/3 ÷ 4/9 = ؟',['3/2','8/27','2/3','6'],0,'القسمة = ضرب في مقلوب المقسوم عليه.','2/3×9/4=18/12=3/2.'],
+['a8','ك','النسب',1,'نسبة عددين 2:3 ومجموعهما 25. ما العدد الأكبر؟',['10','15','12','20'],1,'مجموع الأجزاء = 5، فكم قيمة الجزء؟','الجزء=5، الأكبر=3×5=15.'],
+['a9','ك','النسب',2,'ثمن 3 دفاتر 12 ريالًا. كم ثمن 5 دفاتر؟',['15','18','20','24'],2,'احسب ثمن الدفتر الواحد.','الدفتر=4، 5×4=20.'],
+['a10','ك','النسب',3,'قُسّم 120 بنسبة 1:2:3. كم الجزء الأكبر؟',['40','50','60','30'],2,'مجموع الأجزاء 6.','الجزء=20، الأكبر=60.'],
+['a11','ك','النسبة المئوية',1,'10% من 250 = ؟',['2.5','25','20','50'],1,'10% تعني القسمة على 10.','250÷10=25.'],
+['a12','ك','النسبة المئوية',2,'سعر 150 ريالًا عليه خصم 20%. السعر بعد الخصم؟',['130','120','30','125'],1,'احسب الخصم أولًا ثم اطرحه.','الخصم=30، السعر=120.'],
+['a13','ك','النسبة المئوية',3,'زاد سعر 25% ثم نقص 20% من السعر الجديد. النتيجة النهائية؟',['زيادة 5%','نقص 5%','لا تغيّر','زيادة 25%'],2,'جرّب سعرًا ابتدائيًا 100.','100→125→100.'],
+['a14','ك','المتوسط',1,'متوسط الأعداد 4 و6 و8 = ؟',['5','6','7','8'],1,'اجمع ثم اقسم على عددها.','18÷3=6.'],
+['a15','ك','المتوسط',2,'متوسط 5 أعداد 10، ومجموع أربعة منها 36. العدد الخامس؟',['12','14','16','10'],1,'المجموع الكلي = المتوسط × العدد.','50-36=14.'],
+['a16','ك','المسائل اللفظية',2,'عمر أحمد ضعف عمر سالم ومجموعهما 36. كم عمر سالم؟',['12','18','9','24'],0,'اجعل عمر سالم س وعمر أحمد 2س.','3س=36 فـ س=12.'],
+['a17','ك','الهندسة',1,'محيط مربع طول ضلعه 5 = ؟',['10','20','25','15'],1,'المربع له 4 أضلاع متساوية.','4×5=20.'],
+['a18','ك','الهندسة',2,'مساحة مثلث قاعدته 10 وارتفاعه 6 = ؟',['60','30','16','36'],1,'المساحة = نصف القاعدة × الارتفاع.','½×10×6=30.'],
+['a19','ك','الهندسة',3,'مساحة دائرة نصف قطرها 7 (π=22/7) = ؟',['44','154','49','308'],1,'المساحة = π × نق².','22/7×49=154.'],
+['a20','ك','البيانات',2,'وسيط الأعداد 4 و8 و8 و10 و15 = ؟',['8','9','10','15'],0,'الوسيط هو العدد في المنتصف بعد الترتيب.','الترتيب جاهز والأوسط 8.'],
+['a21','ك','الاحتمالات',1,'احتمال ظهور عدد زوجي عند رمي نرد = ؟',['1/6','1/3','1/2','2/3'],2,'كم عددًا زوجيًا في 1 إلى 6؟','3 من 6 = 1/2.'],
+['a22','ك','الاحتمالات',2,'كيس فيه 3 كرات حمراء و2 زرقاء. احتمال سحب حمراء؟',['2/5','3/5','1/2','3/2'],1,'المرغوب ÷ الكل.','3/5.'],
+['v1','ل','التناظر',1,'قلم : كتابة :: سكين : ؟',['قطع','مطبخ','حاد','خبز'],0,'ما العلاقة بين الأداة ووظيفتها؟','القلم أداة الكتابة والسكين أداة القطع.'],
+['v2','ل','التناظر',1,'جائع : طعام :: عطشان : ؟',['ماء','بحر','كوب','شرب'],0,'الحاجة وما يسدّها.','الجائع يحتاج طعامًا والعطشان يحتاج ماءً.'],
+['v3','ل','المفردة الشاذة',1,'اختر المفردة الشاذة: تفاح، موز، جزر، برتقال',['تفاح','موز','جزر','برتقال'],2,'صنّف الكلمات: فواكه أم لا؟','جزر خضار والبقية فواكه.'],
+['v4','ل','المفردة الشاذة',2,'اختر المفردة الشاذة: سيف، رمح، قوس، قلم',['سيف','رمح','قوس','قلم'],3,'ما القاسم المشترك بين ثلاث منها؟','الثلاث أسلحة والقلم أداة كتابة.'],
+['v5','ل','المضادات والإكمال',1,'ضد كلمة «كريم» هو:',['بخيل','شجاع','سخي','غني'],0,'ابحث عن عكس الجود.','ضد الكريم البخيل.'],
+['v6','ل','المضادات والإكمال',2,'العلم ____ والجهل ظلام',['نور','بحر','ماء','جبل'],0,'ما المقابل المعنوي للظلام؟','العلم نور.'],
+['a23','ك','العمليات الحسابية',2,'305 − 187 = ؟',['118','128','122','108'],0,'استلف من خانة المئات عند الطرح.','187+118=305 فالناتج 118.'],
+['a24','ك','العمليات الحسابية',3,'15 + 3 × 4 − 2 = ؟',['70','25','22','28'],1,'الضرب يسبق الجمع والطرح.','3×4=12، ثم 15+12−2=25.'],
+['a25','ك','الضرب والقسمة',3,'84 ÷ 0.4 = ؟',['21','210','2.1','2100'],1,'اضرب المقسوم والمقسوم عليه في 10.','840÷4=210.'],
+['a26','ك','الكسور',2,'5/6 − 1/3 = ؟',['4/3','1/2','2/3','1/3'],1,'حوّل 1/3 إلى سدس.','5/6−2/6=3/6=1/2.'],
+['a27','ك','النسب',1,'4 : 5 = 8 : س. قيمة س؟',['10','12','9','16'],0,'في كم ضُرب العدد 4 ليصبح 8؟','ضرب في 2 فـ 5×2=10.'],
+['a28','ك','النسبة المئوية',2,'45 تمثل كم % من 180؟',['20%','25%','30%','45%'],1,'قسّم 45 على 180.','45/180=1/4=25%.'],
+['a29','ك','المتوسط',3,'متوسط 6 أعداد 8. أُضيف عدد فصار متوسط الـ7 أعداد 9. ما العدد المضاف؟',['9','12','15','17'],2,'احسب المجموع قبل الإضافة وبعدها.','63−48=15.'],
+['a30','ك','المسائل اللفظية',1,'اشترى خالد 3 كتب سعر الكتاب 15 ريالًا ودفع 100. كم الباقي؟',['45','55','65','85'],1,'احسب ثمن الكتب ثم اطرحه من 100.','45 ثمن الكتب، الباقي 55.'],
+['a31','ك','المسائل اللفظية',3,'سيارة تقطع 240 كم في 3 ساعات. كم تقطع في 5 ساعات بنفس السرعة؟',['300','360','400','480'],2,'احسب السرعة في الساعة أولًا.','السرعة 80، 80×5=400.'],
+['a32','ك','الهندسة',2,'محيط مستطيل طوله 8 وعرضه 5 = ؟',['13','26','40','80'],1,'المحيط = 2 × (الطول + العرض).','2×13=26.'],
+['a33','ك','البيانات',1,'المنوال في الأعداد 3 و5 و5 و7 و9 = ؟',['3','5','7','9'],1,'المنوال هو الأكثر تكرارًا.','5 تكررت مرتين.'],
+['a34','ك','الاحتمالات',3,'رُميت قطعتا نقود. احتمال ظهور صورة في الاثنتين؟',['1/2','1/3','1/4','1/8'],2,'اضرب احتمال كل قطعة.','1/2×1/2=1/4.'],
+['v7','ل','التناظر',2,'طبيب : مستشفى :: معلم : ؟',['مدرسة','كتاب','طالب','سبورة'],0,'الشخص ومكان عمله.','الطبيب يعمل في المستشفى والمعلم في المدرسة.'],
+['v8','ل','المفردة الشاذة',2,'اختر الشاذة: مدرسة، جامعة، مستشفى، معهد',['مدرسة','جامعة','مستشفى','معهد'],2,'ما الوظيفة المشتركة بين ثلاث منها؟','الثلاث تعليمية والمستشفى صحي.'],
+['v9','ل','المضادات والإكمال',2,'أقرب ضد لكلمة «شجاعة»:',['جبن','خوف','حذر','ضعف'],0,'الشجاعة تقابل صفة محددة لا حالة شعورية.','ضد الشجاعة الجبن.'],
+['v10','ل','التناظر',3,'حرارة : مقياس :: زمن : ؟',['ساعة','وقت','يوم','سرعة'],0,'ما الأداة التي تقيس كل ظاهرة؟','الحرارة يقيسها المقياس والزمن تقيسه الساعة.']];
+S.uq=S.uq||[];S.chat=S.chat||[];S.uq.forEach(x=>B.push(x));
+const TABS=[['today','اليوم'],['learn','تعلّم'],['tutor','المدرس'],['chat','محادثة'],['timer','المؤقت'],['mis','الأخطاء'],['stats','التقدم'],['plan','الخطة'],['lib','المصادر'],['set','الإعدادات']];
+let tab='today',Q={sel:'ك',cur:null,tries:0,off:[],st:'ask',mine:0},T={run:false,acc:0,t0:0,subj:'كمي',lesson:'',sum:null},M=null,pend=null,acct=false,delC=false,sugg=null;
+function tasks(d){const h=S.hard&&d===dayNo(),q=h?30:S.split,v=h?15:S.mins-S.split;let a,b;
+ if(d>=43){a='محاكاة كمي ثم مراجعة أخطائك';b='محاكاة لفظي ثم مراجعة أخطائك'}
+ else if(d>=29){a='تدريب مختلط: '+QT[(d*3)%10]+' و'+QT[(d*7+1)%10];b='لفظي مختلط: تناظر وشاذة وإكمال'}
+ else{const rv=d%7==0;a=(rv?'مراجعة واختبار قصير: ':'تأسيس وتدريب: ')+QT[Math.floor((d-1)*10/28)];b=rv?'مراجعة اللفظي واختبار قصير':'متابعة درس من دورة أقسام إيهاب وحل أسئلته'}
+ return[{id:'d'+d+'q',s:'كمي',t:a,m:q,w:'الكمي أضعف عندك الآن، وتثبيته يرفع درجتك أكثر.'},{id:'d'+d+'v',s:'لفظي',t:b,m:v,w:'الانتظام في اللفظي يبني الحصيلة تدريجيًا.'}]}
+const mToday=(d=td())=>Math.round(S.sess.filter(x=>x.d==d).reduce((a,x)=>a+x.sec,0)/60);
+const accOf=s=>{const a=S.ans.filter(x=>x.s==s).slice(-30);return a.length<5?null:Math.round(100*a.filter(x=>x.ok).length/a.length)};
+const accT=s=>{const v=accOf(s);return v==null?'غير محدد':v+'%'};
+const lvlT=s=>{const v=accOf(s);return v==null?'غير محدد (أقل من 5 إجابات)':v>=85?'متقدم':v>=60?'متوسط':'تأسيس'};
+function go(t){tab=t;render()}
+function render(){if(!S.prof){$('#nav').innerHTML='';$('#main').innerHTML=onb();return}$('#nav').innerHTML=TABS.map(x=>`<button class="${x[0]==tab?'on':''}" onclick="go('${x[0]}')">${x[1]}</button>`).join('');
+ $('#main').innerHTML=V[tab]();scrollTo(0,0)}
+function nextTask(){const d=dayNo();for(let i=1;i<=Math.min(d,51);i++){const t=tasks(i).find(x=>!S.done[x.id]);if(t&&i==d)return t}return null}
+function weakest(){const c={};S.mis.filter(m=>!m.ok).forEach(m=>c[m.t]=(c[m.t]||0)+1);const k=Object.keys(c).sort((a,b)=>c[b]-c[a])[0];return k}
+const V={
+today(){const d=dayNo();
+ if(!S.start)return`<h1>عز — AI</h1><p class="mu">مدربك الشخصي للقدرات. خطة 51 يومًا تتكيف مع مستواك الفعلي.</p><div class="card"><h2>ابدأ الخطة</h2><label class="mu">تاريخ اليوم الأول</label><input type="date" id="sd" value="${td()}"><button onclick="S.start=$('#sd').value||td();save();render()">ابدأ</button><p class="mu">الهدف 95+ طموح وليس نتيجة مضمونة؛ المهم رفع مستواك الحقيقي يومًا بعد يوم.</p></div>`;
+ if(d<1)return`<h1>الخطة تبدأ ${esc(S.start)}</h1><div class="card"><button onclick="S.start=td();save();render()">ابدأ اليوم</button></div>`;
+ const nt=nextTask(),tk=tasks(Math.min(d,51)),dn=tk.filter(x=>S.done[x.id]).length,tot=Object.keys(S.done).length,left=Math.max(0,51-d+1);
+ const w=weakest(),ls=S.lib.find(x=>!x.done);
+ let h=`<h1>اليوم ${Math.min(d,51)} من 51</h1><p class="mu">أهلًا ${esc((S.name||'').split(' ')[0])} — ${esc(S.grade||'')} — المرحلة ${ph(Math.min(d,51))}: ${PH[ph(Math.min(d,51))]}</p>
+ <div class="card"><div class="row"><div>أنجزت سابقًا<b>${tot} مهمة</b></div><div>المتبقي للاختبار<b>${rem()==null?'غير محدد':rem()+' يومًا'}</b></div><div>سجلت اليوم<b>${mToday()} د</b></div><div>مهام اليوم<b>${dn}/${tk.length}</b></div></div></div>`;
+ if(d>51)h+=`<div class="card"><h2>انتهت الخطة</h2><p>راجع تقارير التقدم وأخطاءك، وواصل الاختبارات المحاكية.</p></div>`;
+ else if(nt){h+=`<div class="card"><h2>المهمة التالية</h2><p><span class="tag">${nt.s}</span>${esc(nt.t)}</p><p class="mu">لماذا؟ ${nt.w}<br>الوقت التقريبي: ${nt.m} دقيقة</p>
+ <button onclick="S.done['${nt.id}']=1;save();render()">أنجزتها</button><button class="g" onclick="pend='${nt.id}';render()">ما قدرت اليوم</button><button class="g" onclick="T.subj='${nt.s}';go('timer')">ابدأ المؤقت</button>
+ ${pend==nt.id?`<p>وش السبب؟</p>${RS.map(r=>`<button class="g" onclick="S.delay.push({d:td(),id:'${nt.id}',r:'${r}'});pend=null;save();render()">${r}</button>`).join('')}`:''}</div>`}
+ else h+=`<div class="card"><h2>أنهيت مهام اليوم 👏</h2><p class="mu">راجع أخطاءك أو ارتح؛ الراحة والنوم جزء من الخطة.</p></div>`;
+ h+=`<div class="card"><button onclick="sugg=1;render()">ماذا أدرس الآن؟</button><button class="g" onclick="acct=!acct;render()">حاسبني على التزامي</button><button class="${S.hard?'r':'g'}" onclick="S.hard=!S.hard;save();render()">يومي صعب: ${S.hard?'مفعّل':'غير مفعّل'}</button>
+ ${S.hard?'<p class="mu">خطة مخففة اليوم: 30 دقيقة كمي و15 دقيقة لفظي. القليل المنجز أفضل من الترك.</p>':''}
+ ${sugg?`<p><b>الآن:</b> ${nt?esc(nt.t):'راجع أخطاءك'}${w?`<br>ثم راجع موضوع «${esc(w)}» لأنه الأكثر تكرارًا في أخطائك.`:''}${ls&&!w?`<br>درس غير مكتمل: ${esc(ls.name)}`:''}</p>`:''}</div>`;
+ if(acct){const pl=tk.reduce((a,x)=>a+x.m,0),lg=mToday(),rs=S.delay.filter(x=>x.d==td()).map(x=>x.r);
+  h+=`<div class="card"><h2>تقريرك الصريح لليوم</h2><ul><li>التزمت: ${dn} من ${tk.length} مهمة، و${lg} دقيقة مسجلة من ${pl} مخططة.</li><li>لم تنجز: ${tk.length-dn} مهمة.</li><li>أسباب التأخر المسجلة: ${rs.length?esc(rs.join('، ')):'لا يوجد'}.</li><li>تعديل الغد: ${lg<pl/2?'خفف الخطة: ابدأ بالكمي 45 دقيقة فقط ثم أضف حسب طاقتك. لا نضاعف المتأخر.':'كمّل بنفس الخطة دون زيادة.'}</li></ul></div>`}
+ return h},
+tutor(){const o=[['ك','كمي (الكل)'],['ل','لفظي (الكل)'],...[...new Set(B.filter(b=>b[1]=='ك').map(b=>b[2]))].map(t=>[t,t]),...[...new Set(B.filter(b=>b[1]=='ل').map(b=>b[2]))].map(t=>[t,t])];
+ let h=`<h1>المدرس</h1><p class="mu">وضع بديل بلا API: تدريب من بنك أسئلة محلي (${B.length} سؤالًا تجريبيًا) تُكمَّل بأسئلة كمية تتولّد عشوائيًا. هذا ليس نموذج ذكاء اصطناعي متصلًا، لكنه يتكيف مع مستواك ويتتبع أخطاءك فعليًا. الأسئلة ليست من المعاصر 10 أو أي دورة.</p><select onchange="Q.sel=this.value;Q.cur=null;Q.run=null;render()">${o.map(x=>`<option value="${x[0]}" ${x[0]==Q.sel?'selected':''}>${x[1]}</option>`).join('')}</select>`;
+ if(!Q.cur){Q.n=Q.n||10;if(Q.run&&Q.run.fin){const r=Q.run;h+=`<div class="card"><h2>نتيجة الجلسة</h2><p>أجبت صح من أول محاولة على ${r.ok} من ${r.list.length}.</p>${r.short?`<p class="mu">المتوفر في هذا الدرس ${r.list.length} أسئلة فقط من ${r.want} المطلوبة.</p>`:''}</div>`}return h+`<div class="card"><h2>كم سؤالًا تبي؟</h2><div>${[5,10,20,30,40,50].map(n=>`<button class="${n==Q.n?'':'g'}" onclick="Q.n=${n};render()">${n}</button>`).join('')}</div><p class="mu">أسئلة عشوائية بدون تكرار داخل الجلسة، وتتغير في كل جلسة.</p><button onclick="startS()">ابدأ الجلسة (${Q.n} سؤال)</button></div>`}
+ const q=Q.cur,L=(S.lvl[q[2]]||{l:1}).l;
+ h+=`<div class="card"><span class="tag">${q[2]}</span><span class="tag">مستواك ${L}/3</span>${Q.run?`<span class="tag">${Q.run.i}/${Q.run.list.length}</span>`:''}<p style="font-size:1.15rem;margin:10px 0">${esc(q[4])}</p>`;
+ q[5].forEach((t,i)=>{const done=Q.st!='ask';h+=`<button class="opt ${Q.off.includes(i)?'x':''} ${done&&i==q[6]?'c':''}" ${Q.off.includes(i)||done?'disabled':''} onclick="ans(${i})">${esc(t)}</button>`});
+ if(Q.st=='ask'&&Q.tries)h+=`<p><b>تلميح:</b> ${esc(q[7])}<br><span class="mu">جرّب مرة ثانية.</span></p>`;
+ if(Q.st=='ok')h+=`<p style="color:var(--ok)"><b>أحسنت!</b> ${esc(q[8])}</p><button onclick="nextQ()">${nbl()}</button>`;
+ if(Q.st=='type')h+=`<p><b>الشرح:</b> ${esc(q[8])}</p><p>وش سبب خطئك؟ (نسجله في دفتر الأخطاء)</p>${ET.map((e,i)=>`<button class="g" onclick="pt(${i})">${e}</button>`).join('')}`;
+ if(Q.st=='fin')h+=`<p class="mu">سُجّل في دفتر الأخطاء. سنعيد اختبارك فيه لاحقًا.</p><button onclick="nextQ()">${nbl()}</button>`;
+ return h+'</div>'},
+timer(){const subs=S.lib.filter(x=>!x.done);let h=`<h1>المؤقت</h1><div class="card"><select onchange="T.subj=this.value" ${T.run||T.acc?'disabled':''}><option ${T.subj=='كمي'?'selected':''}>كمي</option><option ${T.subj=='لفظي'?'selected':''}>لفظي</option></select>
+ <select onchange="T.lesson=this.value" ${T.run||T.acc?'disabled':''}><option value="">بدون ربط بدرس</option>${subs.map(x=>`<option ${T.lesson==x.name?'selected':''}>${esc(x.name)}</option>`).join('')}</select>
+ <div class="tm" id="tm">${fmt(cur())}</div>`;
+ if(!T.run&&!T.acc)h+=`<button onclick="T.run=true;T.t0=Date.now();render()">ابدأ الجلسة</button>`;
+ else{h+=T.run?`<button class="g" onclick="T.acc+=Date.now()-T.t0;T.run=false;render()">إيقاف مؤقت</button>`:`<button onclick="T.t0=Date.now();T.run=true;render()">استئناف</button>`;h+=`<button class="r" onclick="endS()">إنهاء الجلسة</button>`}
+ h+=`<p class="mu">وقت التوقف المؤقت لا يُحسب مذاكرة. الجلسات الأقل من دقيقة لا تُسجَّل. خذ استراحة 5 دقائق كل 45 دقيقة تقريبًا.</p></div>`;
+ if(T.sum)h+=`<div class="card"><h2>ملخص الجلسة</h2><p>${T.sum}</p></div>`;
+ return h},
+mis(){let h=`<h1>دفتر الأخطاء</h1><div class="card"><button onclick="quiz()">اختبرني في أخطائي</button></div>`;
+ if(M)h+=quizV();
+ h+=`<div class="card"><h2>إضافة خطأ يدويًا</h2><input id="mq" placeholder="نص السؤال"><input id="mm" placeholder="إجابتك"><input id="mr" placeholder="الإجابة الصحيحة (إن عرفتها)"><input id="mt" placeholder="الموضوع"><select id="me">${ET.map(e=>`<option>${e}</option>`).join('')}</select><button onclick="addM()">حفظ</button></div>`;
+ const L=S.mis.slice().reverse();h+=`<div class="card"><h2>الأخطاء (${L.length})</h2>`+(L.length?L.map(m=>`<p><span class="tag">${esc(m.t)}</span><span class="tag">${esc(m.type)}</span>${m.ok?'<span class="tag">أُتقن</span>':''}<br>${esc(m.q)}<br><span class="mu">إجابتك: ${esc(m.mine)} | الصحيحة: ${esc(m.right||'؟')}<br>${esc(m.e||'')}<br>${m.d}${m.rev?' — مراجعة: '+m.rev:''}</span></p>`).join(''):'<p class="mu">لا أخطاء بعد. حل أسئلة مع المدرس وستظهر هنا.</p>')+'</div>';
+ return h},
+stats(){const n=S.ans.length,ok=S.ans.filter(x=>x.ok).length,d=dayNo(),dd=Math.min(Math.max(d-1,0),PL());
+ let done=0,late=0;for(let i=1;i<=dd;i++)tasks(i).forEach(t=>S.done[t.id]?done++:late++);
+ const days=new Set(S.sess.map(x=>x.d)).size,tc={};S.ans.filter(x=>!x.ok).forEach(x=>tc[x.t]=(tc[x.t]||0)+1);
+ const top=Object.entries(tc).sort((a,b)=>b[1]-a[1]).slice(0,5),ec={};S.mis.forEach(m=>ec[m.type]=(ec[m.type]||0)+1);
+ const tot=Math.round(S.sess.reduce((a,x)=>a+x.sec,0)/60),nt=nextTask(),rev=S.lib.filter(x=>x.done&&x.level<=2);
+ const w7=[...Array(7)].map((_,i)=>td(new Date(Date.now()-i*864e5))),sw=S.sess.filter(x=>w7.includes(x.d)),aw=S.ans.filter(x=>w7.includes(x.d));
+ const acw=s=>{const a=aw.filter(x=>x.s==s);return a.length<3?'غير محدد':Math.round(100*a.filter(x=>x.ok).length/a.length)+'%'};
+ const up=Object.entries(S.lvl).filter(e=>e[1].l>=2).map(e=>e[0]),weak=Object.keys(tc).filter(t=>{const a=S.ans.filter(x=>x.t==t);return a.length>=3&&a.filter(x=>x.ok).length/a.length<.6});
+ return`<h1>التقدم</h1><div class="card"><div class="row"><div>أيام منجزة<b>${Math.min(Math.max(d-1,0),PL())}</b></div><div>المتبقي للاختبار<b>${rem()==null?'غير محدد':rem()+' يومًا'}</b></div><div>جلسات المذاكرة<b>${S.sess.length}</b></div><div>وقت المذاكرة المسجل<b>${tot} د</b></div><div>أسئلة مجابة<b>${n}</b></div><div>نسبة الصحيح<b>${n?Math.round(100*ok/n)+'%':'غير محدد'}</b></div><div>مستوى الكمي<b style="font-size:1rem">${lvlT('ك')} (${accT('ك')})</b></div><div>مستوى اللفظي<b style="font-size:1rem">${lvlT('ل')} (${accT('ل')})</b></div></div>
+ <p class="mu">وقت فتح التطبيق: ${Math.round((S.app||0)/60)} د — لا يُحسب مذاكرة. مشاهدة الدرس وحدها لا تعني إتقانًا؛ التقييم من أسئلتك فقط.</p></div>
+ <div class="card"><h2>نقاط الضعف</h2><p>أكثر 5 موضوعات خطأً: ${top.length?top.map(x=>esc(x[0])+' ('+x[1]+')').join('، '):'لا بيانات كافية'}</p><p>أنواع الأخطاء: ${Object.keys(ec).length?Object.entries(ec).map(x=>esc(x[0])+' ('+x[1]+')').join('، '):'لا بيانات'}</p></div>
+ <div class="card"><h2>الدروس والمهام</h2><p>دروس منتهية: ${S.lib.filter(x=>x.done).length} | تحتاج مراجعة: ${rev.length?rev.map(x=>esc(x.name)).join('، '):'لا يوجد'}</p><p>مهام متأخرة: ${late} (منجزة: ${done}) | التالية: ${nt?esc(nt.t):'لا يوجد'}</p></div>
+ <div class="card"><h2>تقرير آخر 7 أيام</h2><ul><li>أيام الالتزام: ${new Set(sw.map(x=>x.d)).size} من 7</li><li>ساعات مسجلة: ${(sw.reduce((a,x)=>a+x.sec,0)/3600).toFixed(1)}</li><li>أسئلة مجابة: ${aw.length}</li><li>دقة الكمي: ${acw('ك')} | دقة اللفظي: ${acw('ل')}</li><li>موضوعات ارتفع مستواها: ${up.length?esc(up.join('، ')):'لا يوجد بعد'}</li><li>تحتاج إعادة دراسة: ${weak.length?esc(weak.join('، ')):'لا يوجد'}</li><li>التوصية: ${aw.length<10?'البيانات قليلة؛ حل 10 أسئلة على الأقل هذا الأسبوع ليصبح التقرير دقيقًا.':new Set(sw.map(x=>x.d)).size<4?'ركز على الانتظام: جلسة قصيرة يوميًا أفضل من ماراثون متقطع.':'استمر، وأعد اختبار نفسك في الأخطاء قبل التقدم لموضوع جديد.'}</li></ul><p class="mu">لا يوجد ضمان للوصول إلى 95+؛ هذا قياس لمستواك الفعلي.</p></div>`},
+plan(){const d=Math.min(Math.max(dayNo(),1),51),p=ph(d),a=[1,15,29,43][p-1],b=[14,28,42,51][p-1];
+ let h=`<h1>خطة 51 يومًا</h1><div class="card">${[1,2,3,4].map(i=>`<p>${i==p?'◀ ':''}<b>المرحلة ${i}</b> (الأيام ${[1,15,29,43][i-1]}–${[14,28,42,51][i-1]}): ${PH[i]}</p>`).join('')}<p class="mu">الخطة مقترحة وقابلة للتعديل: إن لم تتقن موضوعًا فاستخدم المدرس لإعادة التدريب قبل التقدم. عدّل المدة والتوزيع من الإعدادات.</p></div><div class="card"><h2>أيام المرحلة الحالية</h2>`;
+ for(let i=a;i<=b;i++)h+=`<p ${i==d?'style="background:var(--ac2);border-radius:8px;padding:4px 8px"':''}><b>يوم ${i}</b><br>${tasks(i).map(t=>(S.done[t.id]?'✅ ':'⬜ ')+t.s+': '+esc(t.t)+' ('+t.m+'د)').join('<br>')}</p>`;
+ return h+'</div>'},
+lib(){let h=`<h1>المصادر</h1><p class="mu">أضف دروسك بنفسك. الأساسي للكمي: المعاصر 10 — المساعد: قناة «اختصارات القدرات» — الأساسي للفظي: دورة أقسام إيهاب. لا روابط جاهزة هنا.</p><div class="card"><select id="ls"><option>كمي</option><option>لفظي</option></select><input id="ln" placeholder="اسم الدرس"><input id="lu" placeholder="الرابط (اختياري)"><input id="lp" placeholder="رقم الصفحة (اختياري)"><textarea id="lo" rows="2" placeholder="ملاحظات"></textarea><label class="mu">مستوى الفهم (1 ضعيف – 5 ممتاز)</label><input type="range" id="lv" min="1" max="5" value="3"><button onclick="addL()">إضافة الدرس</button></div>`;
+ return h+uqV()+S.lib.map((x,i)=>`<div class="card"><span class="tag">${x.s}</span><b>${esc(x.name)}</b>${x.page?' — ص '+esc(x.page):''}<br>${/^https?:\/\//i.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">فتح الرابط</a><br>`:''}<span class="mu">${esc(x.note)} | الفهم ${x.level}/5</span><br><button class="g" onclick="S.lib[${i}].done=!S.lib[${i}].done;save();render()">${x.done?'إلغاء الإنجاز':'أنهيت الدرس'}</button><button class="g" onclick="S.lib.splice(${i},1);save();render()">حذف</button></div>`).join('')||'<p class="mu">لا دروس بعد.</p>'},
+set(){return`<h1>الإعدادات</h1><div class="card"><label>الاسم الثنائي</label><input value="${esc(S.name)}" onchange="S.name=this.value;save()"><label>الصف الدراسي</label><select onchange="S.grade=this.value;save()">${GR.map(g=>`<option ${g==S.grade?'selected':''}>${g}</option>`).join('')}</select><label>تاريخ الاختبار</label><input type="date" value="${S.exam||''}" onchange="S.exam=this.value;save()"></div><div class="card"><label>بداية الخطة</label><input type="date" value="${S.start||''}" onchange="S.start=this.value;save()"><label>مدة المذاكرة اليومية: <b id="mv">${S.mins}</b> دقيقة</label><input type="range" min="60" max="300" step="15" value="${S.mins}" oninput="S.mins=+this.value;if(S.split>S.mins-15)S.split=S.mins-15;$('#mv').textContent=S.mins;save()"><label>دقائق الكمي: <b id="sv">${S.split}</b> (الباقي للفظي)</label><input type="range" min="15" max="${S.mins-15}" step="15" value="${S.split}" oninput="S.split=+this.value;$('#sv').textContent=S.split;save()"><p class="mu">لا تضحِّ بنومك لزيادة الساعات؛ النوم الكافي يثبّت ما تذاكره.</p></div>
+ <div class="card"><h2>نسخة احتياطية</h2><textarea id="ex" rows="4" readonly>${esc(JSON.stringify(S))}</textarea><button class="g" onclick="try{navigator.clipboard.writeText($('#ex').value)}catch(e){$('#ex').select()}">نسخ</button><button class="g" onclick="dl()">تنزيل ملف</button><textarea id="im" rows="3" placeholder="ألصق النسخة هنا للاستيراد"></textarea><button onclick="imp()">استيراد</button></div>
+ <div class="card"><h2>الخصوصية</h2><p class="mu">بياناتك محفوظة في متصفحك فقط ولا تُرسل لأي جهة. لا يستخدم التطبيق الكاميرا ولا الميكروفون.</p>${delC?'<button class="r" onclick="S={start:null,mins:180,split:120,sess:[],ans:[],mis:[],lib:[],done:{},delay:[],lvl:{},hard:false,app:0};save();delC=false;render()">تأكيد حذف كل البيانات</button><button class="g" onclick="delC=false;render()">إلغاء</button>':'<button class="r" onclick="delC=true;render()">حذف بياناتي</button>'}</div>`}};
+function uqV(){return`<div class="card"><h2>بنك أسئلتك (${S.uq.length})</h2><p class="mu">أضف أسئلة من مصادرك لتظهر في المدرس واختبار الأخطاء. تُحفظ كأسئلة منك وليست محتوى أي دورة.</p><select id="us"><option value="ك">كمي</option><option value="ل">لفظي</option></select><input id="ut" placeholder="الموضوع (مثال: الكسور)"><textarea id="uq" rows="2" placeholder="نص السؤال"></textarea><input id="u0" placeholder="الخيار 1"><input id="u1" placeholder="الخيار 2"><input id="u2" placeholder="الخيار 3"><input id="u3" placeholder="الخيار 4"><select id="ua"><option value="0">الصحيح: 1</option><option value="1">الصحيح: 2</option><option value="2">الصحيح: 3</option><option value="3">الصحيح: 4</option></select><select id="ul"><option value="1">سهل</option><option value="2">متوسط</option><option value="3">صعب</option></select><input id="uh" placeholder="تلميح"><input id="ue" placeholder="شرح الحل"><button onclick="addU()">إضافة السؤال</button>${S.uq.length?'<button class="g" onclick="delU()">حذف آخر سؤال أضفته</button>':''}</div>`}
+function addU(){const o=[0,1,2,3].map(i=>$('#u'+i).value.trim()),q=$('#uq').value.trim();if(!q||o.some(x=>!x)){toast('اكتب السؤال والخيارات الأربعة.');return}const x=['u'+Date.now(),$('#us').value,$('#ut').value.trim()||'أسئلتي',+$('#ul').value,q,o,+$('#ua').value,$('#uh').value||'فكّر في أول خطوة.',$('#ue').value||'راجع الحل في مصدرك.'];S.uq.push(x);B.push(x);save();render()}
+function delU(){const x=S.uq.pop();const i=B.findIndex(b=>b[0]==x[0]);if(i>=0)B.splice(i,1);save();render()}
+async function dl(){try{const d=await claude.use('downloads');if(!d){toast('التنزيل غير متاح هنا؛ استخدم زر النسخ.');return}await d.save({filename:'azm-backup-'+td()+'.json',data:new Blob([JSON.stringify(S)],{type:'application/json'})})}catch(e){}}
+let C={busy:0,err:'',note:''};
+function ctx(){const w=weakest(),ls=Object.entries(S.lvl).map(e=>e[0]+': مستوى '+e[1].l+'/3').join('، '),ms=S.mis.filter(m=>!m.ok).slice(-5).map(m=>m.t+' ('+m.type+')').join('، ');return`اسم الطالب: ${(S.name||'').split(' ')[0]||'غير محدد'}. الصف: ${S.grade||'غير محدد'}. باقي على الاختبار: ${rem()==null?'غير محدد':rem()+' يومًا'}. مستوى الكمي: ${lvlT('ك')}. مستوى اللفظي: ${lvlT('ل')}. مستويات المواضيع: ${ls||'لا بيانات'}. آخر أخطاء غير متقنة: ${ms||'لا يوجد'}. أكثر موضوع خطأً: ${w||'لا يوجد'}. اليوم ${dayNo()} من 51. ملخص آخر جلسة: ${S.sum||'لا يوجد'}.`}
+const SYS='أنت «عز»، مدرب قدرات سعودي ودود. تكلم بلهجة سعودية بيضاء بسيطة وتستخدم الفصحى المبسطة للمصطلحات. الطالب في الثانوي، ضعيف في الكمي واللفظي، ويصعب عليه الاستمرار بعد الحماس. القواعد: سؤال تدريبي واحد فقط في كل رد ثم انتظر إجابته. إن أخطأ أعطه تلميحًا قبل الحل، ولا تعطه الحل إلا بعد محاولتين. قسّم الشرح لخطوات صغيرة، وحدد سبب الخطأ (تأسيس، فهم السؤال، حساب، نسيان قاعدة، استعجال، وقت، تخمين). ارفع الصعوبة عند التحسن وخفضها إذا ظهر ضعف في الأساسيات. لا تدّعِ أن الأسئلة من المعاصر 10 أو أي دورة، ولا تخترع روابط أو فيديوهات، ولا تشجع على السهر، ولا تضمن 95+، ولا توبخه أبدًا. الرد لا يتجاوز 6 أسطر.';
+function chatHtml(){const m=S.chat;return(m.length?m.filter(x=>x.c||C.busy).map(x=>`<p><span class="tag">${x.r=='u'?'أنت':'المدرس'}</span><br>${esc(x.c||'…').replace(/\n/g,'<br>')}</p>`).join(''):'<p class="mu">اكتب «ابدأ» أو اسأل عن أي مسألة.</p>')+(C.err?`<p style="color:var(--bad)">${esc(C.err)}</p>`:'')+(C.note?`<p class="mu">${esc(C.note)}</p>`:'')}
+V.chat=()=>`<h1>اسأل المدرس</h1><p class="mu">محادثة بالعربية مع Claude، وتعتمد على مستواك وأخطائك المسجلة وملخص آخر جلسة. أول رسالة تطلب موافقتك على استخدام Claude. بدونها يبقى تبويب «المدرس» المحلي يعمل.</p><div class="card" id="cl">${chatHtml()}</div><textarea id="ci" rows="2" placeholder="اكتب بالعربي…"></textarea><button onclick="send()" ${C.busy?'disabled':''}>إرسال</button><button class="g" onclick="mic()">🎤 إملاء صوتي</button><button class="g" onclick="speak()">🔊 اقرأ آخر رد</button><button class="g" onclick="endChat()">إنهاء وحفظ الملخص</button><p class="mu">الميكروفون لا يعمل إلا عند ضغطك على زر الإملاء، ولا يُحفظ أي صوت. قد يعالج المتصفح الصوت عبر خدمته.</p>`;
+async function send(){const el=$('#ci'),t=el.value.trim();if(!t||C.busy)return;const a={r:'a',c:''};S.chat.push({r:'u',c:t},a);C.busy=1;C.err='';C.note='';render();
+ try{const sm=await claude.use('sample');if(!sm)throw{code:'na'};
+  const tr=S.chat.slice(-15,-2).map(x=>(x.r=='u'?'الطالب: ':'المدرس: ')+x.c).join('\n');
+  const r=await sm(SYS+'\n\nبيانات الطالب الفعلية من التطبيق: '+ctx()+'\n\nالمحادثة السابقة:\n'+(tr||'(بداية)')+'\n\nرسالة الطالب الآن: '+t+'\n\nرد كمدرب عز.',{cache:false,onText:({text})=>{a.c=text;const e=$('#cl');if(e)e.innerHTML=chatHtml()}});a.c=r.text}
+ catch(e){C.err=e.code=='not_granted'?'لم توافق على استخدام Claude. يمكنك استخدام تبويب «المدرس» المحلي.':e.code=='rate_limited'?'طلبات كثيرة، انتظر قليلًا ثم أعد المحاولة.':'المدرس الذكي غير متاح الآن (يعمل فقط داخل صفحة Claude). تبويب «المدرس» المحلي يعمل بدون اتصال.';if(!a.c)S.chat.splice(S.chat.indexOf(a),1)}
+ C.busy=0;if(S.chat.length>30)S.chat=S.chat.slice(-20);save();render()}
+async function endChat(){if(S.chat.length<2||C.busy)return;C.busy=1;C.note='';render();try{const sm=await claude.use('sample');if(!sm)throw 0;const r=await sm('لخّص في سطرين بالعربية: ما الذي درسه الطالب، وما الأخطاء التي ظهرت، وما الخطوة التالية. المحادثة:\n'+S.chat.map(x=>(x.r=='u'?'الطالب: ':'المدرس: ')+x.c).join('\n'),{cache:false});S.sum=r.text;S.chat=[];C.note='حُفظ ملخص الجلسة وسيستخدمه المدرس في المحادثة القادمة.'}catch(e){C.err='تعذر إنشاء الملخص الآن.'}C.busy=0;save();render()}
+function mic(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){C.err='الإملاء الصوتي غير مدعوم هنا. اكتب رسالتك.';render();return}const r=new R();r.lang='ar-SA';r.onresult=e=>{$('#ci').value+=e.results[0][0].transcript};r.onerror=()=>{C.err='تعذر الوصول للميكروفون. اكتب رسالتك.';render()};try{r.start()}catch(e){}}
+function speak(){const a=[...S.chat].reverse().find(x=>x.r=='a'&&x.c);if(!a||!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(a.c);u.lang='ar-SA';speechSynthesis.cancel();speechSynthesis.speak(u)}
+const GR=['أول ثانوي','ثاني ثانوي','ثالث ثانوي','خريج'],EX=[['أقل من شهر',20],['أكثر من شهر',45],['أكثر من شهرين',75],['سنة',365]];
+function rem(){return S.exam?Math.max(0,Math.round((new Date(S.exam)-new Date(td()))/864e5)):null}
+function onb(){return`<h1>أهلًا بك في عز — AI</h1><p class="mu">عبّ بياناتك مرة وحدة عشان نجهّز خطتك.</p><div class="card"><label>الاسم الثنائي</label><input id="on" placeholder="مثال: محمد العتيبي" value="${esc(S.name||'')}"><label>الصف الدراسي</label><select id="og">${GR.map(g=>`<option>${g}</option>`).join('')}</select><label>كم باقي على الاختبار؟</label><select id="oe">${EX.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('')}</select><label>تاريخ الاختبار إن كنت تعرفه (اختياري، ويُقدَّم على الخيار أعلاه)</label><input type="date" id="od"><p class="mu">الخيار تقريبي، وكل يوم ينقص المتبقي يومًا تلقائيًا. تقدر تعدّل التاريخ لاحقًا من الإعدادات.</p><button onclick="saveProf()">ابدأ</button></div>`}
+function saveProf(){const n=$('#on').value.trim().replace(/\s+/g,' ');if(n.split(' ').length<2){toast('اكتب اسمك الثنائي (الاسم واسم الأب أو العائلة).');return}const d=$('#od').value;S.name=n;S.grade=$('#og').value;S.exam=d||td(new Date(Date.now()+EX[+$('#oe').value][1]*864e5));if(!S.start)S.start=td();S.prof=true;save();render()}
+const STG=['متوسط','أول ثانوي','ثاني ثانوي','ثالث ثانوي','جامعي/خريج'],EXM=['القدرات العامة','التحصيلي','مادة أو اختبار آخر'],LV=['ضعيف','متوسط','جيد'],TG=['70%','80%','90%','95%+'],MN=[30,60,90,120,180],DN=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],EXD=[['أقل من شهر',20],['أكثر من شهر',45],['أكثر من شهرين',75],['سنة',365]];
+let OB={n:'',src:0,stg:3,ex:0,xd:1,dt:'',lv:0,tg:2,mn:2,dy:[0,1,2,3,4],tp:'',er:[]},EDIT=false,W='',CTL=false;
+S.plan=S.plan||[];S.topics=S.topics||[];
+const PL=()=>S.plan.length?S.plan[S.plan.length-1].n:0;
+const chips=(k,a,s)=>a.map((x,i)=>`<button class="${i==s?'':'g'}" onclick="ob('${k}',${i})">${x}</button>`).join('');
+function ob(k,v){OB[k]=v;if(k=='xd')OB.dt='';render()}
+function obd(i){const a=OB.dy,p=a.indexOf(i);p<0?a.push(i):a.splice(p,1);render()}
+const QUD=()=>{const q=QT.map(t=>({t,s:'كمي'})),v=['التناظر','المفردة الشاذة','المضادات والإكمال','استيعاب المقروء'].map(t=>({t,s:'لفظي'})),o=[];let i=0,j=0;while(i<q.length||j<v.length){for(let k=0;k<2&&i<q.length;k++)o.push(q[i++]);if(j<v.length)o.push(v[j++])}return o.map((x,n)=>({...x,i:n}))};
+function onb(){const o=OB;return`<h1>أنشئ خطتك</h1><p class="mu">خطوة وحدة، وتطلع لك خطة جاهزة.</p><div class="card"><label>الاسم (اختياري)</label><input value="${esc(o.n)}" oninput="OB.n=this.value"><p>هل عندك مصادر تذاكر منها؟</p>${chips('src',['نعم، عندي مصادر','لا، أبي أبدأ من الصفر'],o.src)}<p>المرحلة الدراسية</p>${chips('stg',STG,o.stg)}<p>الاختبار</p>${chips('ex',EXM,o.ex)}${o.ex?`<label>موضوعات المادة (مفصولة بفاصلة)</label><textarea rows="2" oninput="OB.tp=this.value" placeholder="مثال: الوحدة الأولى، الوحدة الثانية">${esc(o.tp)}</textarea>`:''}<p>كم باقي على الاختبار؟</p>${chips('xd',EXD.map(x=>x[0]),o.dt?-1:o.xd)}<label>أو حدد تاريخ الاختبار</label><input type="date" value="${o.dt}" oninput="OB.dt=this.value;render()"><p>مستواك الحالي</p>${chips('lv',LV,o.lv)}<p>الدرجة المستهدفة</p>${chips('tg',TG,o.tg)}<p>الوقت المتاح يوميًا</p>${chips('mn',MN.map(m=>m+' دقيقة'),o.mn)}<p>أيام المذاكرة</p>${DN.map((d,i)=>`<button class="${o.dy.includes(i)?'':'g'}" onclick="obd(${i})">${d}</button>`).join('')}${o.er.length?`<p style="color:var(--bad)">${o.er.map(x=>esc(x)).join('<br>')}</p>`:''}<br><button onclick="mk()">أنشئ خطتي</button><p class="mu">بياناتك محفوظة في متصفحك فقط، بلا حسابات ولا مزامنة بين الأجهزة.</p></div>`}
+function mk(){const o=OB,tp=o.ex==0?QUD():o.tp.split(/[,،\n]/).map(s=>s.trim()).filter(Boolean).map((t,i)=>({t,s:'المادة',i})),ex=o.dt||td(new Date(Date.now()+EXD[o.xd][1]*864e5)),er=[];
+ if(!tp.length)er.push('اكتب موضوعات اختبارك مفصولة بفاصلة.');if(!o.dy.length)er.push('اختر يومًا واحدًا على الأقل.');if(ex<=td())er.push('موعد الاختبار لازم يكون بعد اليوم.');
+ if(er.length){o.er=er;render();return}
+ const bk=[S.P,S.exam,S.start,S.topics];S.zero=o.src==1;S.P={lv:o.lv,tg:o.tg,mn:o.mn,dy:o.dy.slice(),ex:o.ex};S.exam=ex;S.start=td();S.topics=tp;const pl=gen(td(),tp);
+ if(!pl.length){[S.P,S.exam,S.start,S.topics]=bk;o.er=[W||'تعذر إنشاء الخطة.'];render();return}
+ S.plan=pl;S.warn=W;S.name=o.n.trim();S.grade=STG[o.stg];S.done={};S.delay=[];S.hard=false;S.prof=true;S.zero=o.src==1;o.er=[];EDIT=false;save();go(S.zero&&!S.fd.pl?'learn':'today')}
+function gen(from,tp){const P=S.P,mins=MN[P.mn],ex=S.exam,ds=[];let c=from;
+ while(c<ex){const dt=new Date(c+'T12:00:00');if(P.dy.includes(dt.getDay()))ds.push(c);c=td(new Date(+dt+864e5))}
+ const N=ds.length;W='';if(!N){W='لا توجد أيام دراسة قبل موعد الاختبار. غيّر الموعد أو أيام المذاكرة.';return[]}if(!tp.length)return[];
+ const need=tp.length*(P.lv==0?75:P.lv==1?55:40),have=N*mins;
+ if(have<need)W=`الوقت المتاح (${have} دقيقة) أقل من المقدّر لتغطية ${tp.length} موضوعات (${need} دقيقة). ركّزنا على الأساسيات؛ زد الوقت أو الأيام لتغطية أفضل.`;
+ if(P.tg==3&&have<need*1.3)W+=' الهدف 95%+ طموح مع هذا الوقت، ولا نضمنه.';
+ const dpt=P.lv==0?2:1,LD=Math.max(1,Math.floor(N*.7)),U=[];tp.forEach(x=>{U.push({x,p:0});if(dpt==2)U.push({x,p:1})});
+ const per=Math.ceil(U.length/LD),n0=new Date(S.start+'T12:00:00'),lj={},out=[];let u=0;
+ for(let j=0;j<N;j++){const d=ds[j],T=[];let k=0;
+  const ad=(s,t,m,w,st,kd,x)=>T.push({id:d+'-'+(k++),s,t,m,w,st,k:kd,ti:x?x.i:-1,top:x?x.t:''});
+  const rv=Object.values(lj).filter(o=>[1,3,7].includes(j-o.j)).slice(0,2),mr=j%4==3&&j>0;
+  rv.forEach(o=>ad(o.x.s,'مراجعة متباعدة: '+o.x.t,10,'المراجعة المتباعدة تثبّت المعلومة في الذاكرة.',['اكتب ما تتذكره عن الموضوع بدون النظر','راجع ما نسيته فقط'],'R',o.x));
+  const rest=mins-rv.length*10-(mr?15:0);
+  if(j<LD&&u<U.length){const tk=U.slice(u,u+per);u+=per;const sh=Math.floor(rest/tk.length);
+   tk.forEach(q=>{const t=q.x.t,hq=dpt==1||q.p==1;
+    ad(q.x.s,(q.p?'تدريب متدرج: ':'تعلّم: ')+t,Math.max(10,sh-(hq?10:0)),q.p?'التدريب بعد الفهم يرفع الدقة تدريجيًا.':'الفهم أولًا قبل السرعة.',q.p?['حل 6 أسئلة من السهل للأصعب','راجع كل خطأ واكتب سببه','سجّل الأخطاء في الدفتر']:[S.zero?'افتح تبويب «تعلّم» وأكمل درسك التالي':'شاهد أو اقرأ شرح «'+t+'» من مصدرك','حل مثالين بخطوات مكتوبة','اكتب القاعدة بجملتك'],hq?'L':'P',q.x);
+    if(hq){ad(q.x.s,'اختبار قصير: '+t,10,'الاختبار القصير يكشف ما لم يثبت بعد.',['حل 5 أسئلة قصيرة بدون النظر للشرح','صحح وسجّل الأخطاء'],'Q',q.x);lj[q.x.i]={j,x:q.x}}})}
+  else if(j<N-Math.ceil(N*.1)){const a=tp[(j*2)%tp.length],b=tp[(j*2+1)%tp.length];
+   ad(a.s,'تدريب مختلط: '+a.t+(b!=a?' و'+b.t:''),Math.max(10,rest-15),'التنويع يرفع الجاهزية للاختبار الحقيقي.',['حل أسئلة من الموضوعين بالتناوب','قيّد وقتك لكل سؤال','راجع أخطاءك'],'P',a);
+   ad(a.s,'اختبار قصير مختلط',15,'قياس سريع لمستواك الفعلي.',['حل 8 أسئلة منوعة','صحح وسجّل الأخطاء'],'Q',a)}
+  else{if(j%3==0)ad(tp[0].s,'اختبار تجريبي',Math.min(Math.max(rest,15),90),'المحاكاة تدرّبك على ضغط الوقت.',['حاكِ ظروف الاختبار والوقت','صحح وسجّل الأخطاء','حدد 3 مهارات تحتاج مراجعة'],'P',tp[j%tp.length]);
+   else{const a=tp[j%tp.length];ad(a.s,'مراجعة نهائية: '+a.t,Math.max(10,rest),'مراجعة أخيرة للمهم قبل الاختبار.',['لخّص الموضوع في 5 نقاط','حل 5 أسئلة','راجع أخطاءك'],'P',a)}}
+  if(mr)ad(tp[0].s,'مراجعة دفتر الأخطاء',15,'الأخطاء المتكررة أهم مصدر للتحسن.',['افتح دفتر الأخطاء','أعد حل الأخطاء غير المتقنة'],'M',null);
+  let sum=T.reduce((a,t)=>a+t.m,0);
+  while(sum>mins&&T.length>1){const ks=T.map(t=>t.k),i=ks.lastIndexOf('Q'),r=i>=0?i:ks.lastIndexOf('R'),z=r>=0?r:ks.lastIndexOf('M');if(z<0)break;sum-=T[z].m;T.splice(z,1)}
+  if(sum>mins){const f=mins/sum;T.forEach(t=>t.m=Math.max(5,Math.floor(t.m*f)));sum=T.reduce((a,t)=>a+t.m,0)}
+  out.push({n:Math.round((new Date(d+'T12:00:00')-n0)/864e5)+1,date:d,br:sum>45,t:T})}
+ return out}
+function tasks(d){const x=S.plan.find(p=>p.n==d);if(!x)return[];if(S.hard&&d===dayNo())return x.t.slice(0,2).map(t=>({...t,m:Math.min(t.m,20)}));return x.t}
+function nextTask(){return tasks(dayNo()).find(t=>!S.done[t.id])||null}
+function nextT(id){const x=S.plan.find(p=>p.date==td());if(!x)return;const i=x.t.findIndex(t=>t.id==id);if(x.t.filter(t=>!S.done[t.id]).length<2){toast('هذي آخر مهمة اليوم.');return}x.t.push(x.t.splice(i,1)[0]);save();render()}
+function startNow(s){if(s=='كمي'||s=='لفظي')T.subj=s;if(!T.run&&!T.acc){T.run=true;T.t0=Date.now()}go('timer')}
+function openTop(id){const t=S.plan.flatMap(p=>p.t).find(x=>x.id==id);if(t){Q.sel=t.top;Q.cur=null;go('tutor')}}
+function tgd(i){const a=S.P.dy,p=a.indexOf(i);if(p<0)a.push(i);else if(a.length>1)a.splice(p,1);save();render()}
+function rebal(){const t0=td(),dn=new Set(S.plan.flatMap(p=>p.t).filter(t=>t.k=='L'&&S.done[t.id]).map(t=>t.ti)),from=tasks(dayNo()).some(t=>S.done[t.id])?td(new Date(Date.now()+864e5)):t0,rest=S.topics.filter(x=>!dn.has(x.i));S.plan=S.plan.filter(p=>p.date<from).concat(gen(from,rest));S.warn=W;CTL=false;save();render()}
+const dH=x=>`<p><b>${x.date}</b> — ${DN[new Date(x.date+'T12:00:00').getDay()]}${x.date==td()?' (اليوم)':''}<br>${x.t.map(t=>(S.done[t.id]?'✅ ':'⬜ ')+esc(t.t)+' ('+t.m+'د)').join('<br>')}</p>`;
+V.today=()=>{if(EDIT||!S.plan.length)return onb();const t0=td(),x=S.plan.find(p=>p.date==t0),all=S.plan.flatMap(p=>p.t),dn=all.filter(t=>S.done[t.id]).length,pc=all.length?Math.round(100*dn/all.length):0,late=S.plan.filter(p=>p.date<t0).flatMap(p=>p.t).filter(t=>!S.done[t.id]).length,nt=nextTask(),r=rem();
+ let h=`<h1>أهلًا ${esc((S.name||'').split(' ')[0]||'بك')}</h1><div class="card"><div class="row"><div>المتبقي للاختبار<b>${r==null?'غير محدد':r+' يومًا'}</b></div><div>الإنجاز<b>${pc}%</b></div></div><div class="bar" style="margin-top:8px"><i style="width:${pc}%"></i></div></div>`;
+ if(S.warn)h+=`<div class="card" style="border-color:var(--bad)"><b>تنبيه:</b> ${esc(S.warn)}</div>`;
+ if(nt)h+=`<div class="card"><span class="tag">${esc(nt.s)}</span><span class="tag">${nt.m} دقيقة</span><h2>${esc(nt.t)}</h2><ol>${nt.st.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="mu">${esc(nt.w)}${x&&x.br?' خذ استراحة 5 دقائق بين المهام.':''}</p><button onclick="startNow('${esc(nt.s)}')">ابدأ الآن</button><button class="g" onclick="S.done['${nt.id}']=1;save();render()">أنجزت</button><button class="g" onclick="nextT('${nt.id}')">التالي</button>${B.some(b=>b[2]==nt.top)?`<button class="g" onclick="openTop('${nt.id}')">افتح التدريب</button>`:''}</div>`;
+ else if(x)h+=`<div class="card"><h2>أنهيت مهام اليوم 👏</h2><p class="mu">ارتح، والنوم الكافي جزء من الخطة.</p></div>`;
+ else{const nx=S.plan.find(p=>p.date>t0);h+=`<div class="card"><h2>${nx?'اليوم راحة':'انتهت الخطة'}</h2><p class="mu">${nx?'مهمتك القادمة يوم '+nx.date+': '+esc(nx.t[0].t):'حان وقت الاختبار أو انتهت أيام الدراسة.'}</p></div>`}
+ h+=`<button class="g" onclick="go('plan')">الجدول الأسبوعي والخطة الكاملة</button><details class="card" ${CTL?'open':''} ontoggle="CTL=this.open"><summary><b>فاتتني جلسة أو تغيّر وقتي</b></summary>${late?`<p class="mu">عندك ${late} مهام فائتة. إعادة التوزيع تنقل المتبقي على الأيام القادمة بدون مضاعفة.</p>`:''}<p>الوقت اليومي</p><select onchange="S.P.mn=+this.value;save()">${MN.map((m,i)=>`<option value="${i}" ${i==S.P.mn?'selected':''}>${m} دقيقة</option>`).join('')}</select><p>أيام المذاكرة</p>${DN.map((d,i)=>`<button class="${S.P.dy.includes(i)?'':'g'}" onclick="tgd(${i})">${d}</button>`).join('')}<br><button onclick="rebal()">أعد توزيع خطتي</button></details><div class="card"><button class="${S.hard?'r':'g'}" onclick="S.hard=!S.hard;save();render()">يومي صعب: ${S.hard?'مفعّل':'غير مفعّل'}</button><button class="g" onclick="acct=!acct;render()">حاسبني على التزامي</button>${acct?(()=>{const tk=tasks(dayNo()),pl=tk.reduce((a,t)=>a+t.m,0),lg=mToday();return`<p>التزمت بـ ${tk.filter(t=>S.done[t.id]).length} من ${tk.length} مهام، وسجلت ${lg} من ${pl} دقيقة. ${lg<pl/2?'للغد: خفف وابدأ بالأهم بدون مضاعفة المتأخر.':'كمّل بنفس الخطة.'}</p>`})():''}</div>`;
+ return h};
+V.plan=()=>{if(EDIT||!S.plan.length)return onb();const t0=td();return`<h1>الخطة</h1><div class="card"><h2>الأسبوع القادم</h2>${S.plan.filter(x=>x.date>=t0).slice(0,7).map(dH).join('')||'<p class="mu">لا أيام قادمة.</p>'}</div><details class="card"><summary><b>الخطة الكاملة (${S.plan.length} يوم دراسة)</b></summary>${S.plan.map(dH).join('')}</details><button class="g" onclick="EDIT=true;OB.n=S.name||'';go('today')">إنشاء خطة جديدة ببيانات مختلفة</button><p class="mu">الخطة الجديدة تستبدل الحالية.</p>`};
+S.fd=S.fd||{pl:null,pass:{},done:{},rv:{},sr:0};
+let LS={m:'home'},AIS=0;
+const ORD=['l1','l2','l7','l3','l4','l8','l5','l6'];
+const LES={
+l1:{s:'ك',t:'الجمع والطرح',e:'الجمع يعني ضم كميتين، والطرح يعني معرفة الفرق بينهما. نرتّب الأرقام تحت بعض (آحاد تحت آحاد، عشرات تحت عشرات) ونبدأ من اليمين. في الجمع إذا زاد ناتج الخانة عن 9 نكتب الآحاد ونحمل العشرة للخانة التالية. في الطرح إذا كان الرقم العلوي أصغر نقترض عشرة من الخانة التالية.',x:'48 + 37 = ؟',w:['1) الآحاد: 8+7=15، نكتب 5 ونحمل 1.','2) العشرات: 4+3=7، نضيف المحمول 1 فتصير 8.','3) الناتج 85.'],alt:'جرّب التجزئة: 48+37 = 48+30 أي 78، ثم 78+7 = 85. جزّئ العدد الثاني إلى عشرات وآحاد وأضفها على التوالي.',
+p:[['35 + 27 = ؟',['62','52','63','72'],0,'الآحاد 5+7=12 نكتب 2 ونحمل 1، العشرات 3+2+1=6، فالناتج 62.'],['56 + 38 = ؟',['84','94','93','95'],1,'الآحاد 6+8=14 نكتب 4 ونحمل 1، العشرات 5+3+1=9، فالناتج 94.']],
+c:[['92 − 47 = ؟',['55','45','35','46'],1,'نقترض عشرة: 12−7=5، ثم العشرات 8−4=4، فالناتج 45.'],['300 − 168 = ؟',['142','132','122','232'],1,'168+132=300 فالناتج 132.']]},
+l2:{s:'ك',t:'الضرب والقسمة',e:'الضرب جمع متكرر: 6×4 يعني 4 مجموعات في كل واحدة 6. والقسمة عكس الضرب: 24÷6 تسأل كم مرة يدخل 6 في 24؟ احفظ جدول الضرب لأنه أساس الكمي.',x:'23 × 4 = ؟',w:['1) نجزّئ 23 إلى 20 و 3.','2) 20×4=80 و 3×4=12.','3) نجمع: 80+12=92.'],alt:'للقسمة اسأل نفسك: أي عدد أضربه في المقسوم عليه ليعطيني المقسوم؟ مثلًا 42÷7: 7×6=42 فالناتج 6.',
+p:[['9 × 6 = ؟',['54','56','63','45'],0,'9×6: نعد بالتكرار 9، 18، 27، 36، 45، 54.'],['36 ÷ 4 = ؟',['8','9','7','6'],1,'4×9=36 فالناتج 9.']],
+c:[['15 × 6 = ؟',['80','90','96','100'],1,'10×6=60 و 5×6=30، والمجموع 90.'],['84 ÷ 7 = ؟',['11','12','14','13'],1,'7×12=84 فالناتج 12.']]},
+l3:{s:'ك',t:'الكسور البسيطة',e:'الكسر يمثل جزءًا من كل: في 3/4 المقام 4 هو عدد الأجزاء المتساوية، والبسط 3 عدد الأجزاء التي أخذناها. لا نجمع كسورًا إلا إذا تساوت مقاماتها؛ فإن اختلفت نوحّدها أولًا.',x:'1/2 + 1/4 = ؟',w:['1) نحوّل 1/2 إلى مقام 4: هي 2/4.','2) نجمع البسطين فقط: 2+1=3.','3) المقام يبقى 4 فالناتج 3/4.'],alt:'تخيّل بيتزا مقسمة 4 قطع: نصفها قطعتان (2/4) وربعها قطعة (1/4)، فالمجموع 3 قطع من 4.',
+p:[['2/5 + 1/5 = ؟',['3/10','3/5','2/5','1/5'],1,'المقامات متساوية، نجمع البسطين 2+1=3 ونبقي المقام 5.'],['1/3 + 1/6 = ؟',['2/9','1/2','2/6','1/3'],1,'نحوّل 1/3 إلى 2/6، ثم 2/6+1/6=3/6=1/2.']],
+c:[['3/4 من 20 = ؟',['15','12','5','16'],0,'20÷4=5 ثم 5×3=15.'],['5/6 − 1/3 = ؟',['1/2','4/3','2/3','1/3'],0,'1/3=2/6، إذن 5/6−2/6=3/6=1/2.']]},
+l4:{s:'ك',t:'النسب والتناسب',e:'النسبة 2:3 مقارنة بين كميتين. التناسب يعني أن نسبتين متساويتان مثل 2:3 = 4:6. لإيجاد المجهول نضرب الطرفين في العدد نفسه. وللتوزيع بنسبة: نجمع الأجزاء ثم نقسم الكمية على المجموع لنعرف قيمة الجزء الواحد.',x:'قُسّم 40 ريالًا بنسبة 3:5. كم نصيب الأكبر؟',w:['1) مجموع الأجزاء 3+5=8.','2) قيمة الجزء: 40÷8=5.','3) نصيب الأكبر 5×5=25.'],alt:'طريقة الجدول: اكتب قيمة كل نصيب: 3×5=15 و 5×5=25، ومجموعهما 40 يؤكد صحة الحل.',
+p:[['2 : 3 = 8 : س. ما قيمة س؟',['10','12','9','16'],1,'2×4=8 فنضرب 3×4=12.'],['في كيس 3 كرات حمراء لكل 2 زرقاء. إن كانت الحمراء 12 فكم الزرقاء؟',['6','8','10','18'],1,'3×4=12 فنضرب 2×4=8.']],
+c:[['قُسّم 60 بنسبة 1:2. كم الجزء الأصغر؟',['20','30','40','10'],0,'الأجزاء 3، الجزء الواحد 60÷3=20.'],['ثمن 4 أقلام 12 ريالًا. كم ثمن 7 أقلام؟',['18','21','24','28'],1,'ثمن القلم 12÷4=3، إذن 7×3=21.']]},
+l5:{s:'ك',t:'النسبة المئوية',e:'النسبة المئوية كسر مقامه 100: 25% تعني 25/100. لإيجاد نسبة من عدد نضرب العدد في النسبة ثم نقسم على 100. اختصارات: 10% = العدد ÷ 10، و 50% = النصف، و 25% = الربع.',x:'20% من 150 = ؟',w:['1) 10% من 150 = 15.','2) 20% ضعف 10%: 15×2=30.','3) الناتج 30.'],alt:'بالضرب المباشر: 20/100 × 150 = 3000/100 = 30.',
+p:[['50% من 80 = ؟',['20','40','50','30'],1,'50% هي النصف، نصف 80 = 40.'],['10% من 350 = ؟',['3.5','35','350','30'],1,'10% تعني القسمة على 10: 350÷10=35.']],
+c:[['قميص سعره 200 ريال عليه خصم 25%. كم السعر بعد الخصم؟',['150','175','50','125'],0,'25% ربع 200 = 50، والسعر بعد الخصم 200−50=150.'],['18 تمثل كم % من 72؟',['20%','25%','30%','18%'],1,'18/72 = 1/4 = 25%.']]},
+l6:{s:'ك',t:'المتوسط الحسابي',e:'المتوسط = مجموع القيم ÷ عددها. إذا عرفت المتوسط وعدد القيم فالمجموع = المتوسط × العدد، وهذه الحيلة تحل معظم مسائل المتوسط.',x:'متوسط 3 أعداد 10، اثنان منها 8 و 12. ما الثالث؟',w:['1) المجموع الكلي = 10×3 = 30.','2) مجموع المعلومين 8+12 = 20.','3) الثالث = 30−20 = 10.'],alt:'قارن كل عدد بالمتوسط: 8 ينقص 2 عن 10، و 12 يزيد 2، فيتعادلان والثالث يساوي المتوسط 10.',
+p:[['متوسط 2 و 4 و 9 = ؟',['4','5','6','15'],1,'المجموع 15، 15÷3 = 5.'],['متوسط 4 أعداد 6، مجموع ثلاثة منها 20. ما الرابع؟',['2','4','6','8'],1,'المجموع الكلي 6×4=24، إذن الرابع 24−20=4.']],
+c:[['متوسط درجات 5 اختبارات 80. ما مجموع الدرجات؟',['16','85','400','405'],2,'المجموع = المتوسط × العدد = 80×5 = 400.'],['متوسط 3 أعداد 7، أُضيف عدد رابع فصار المتوسط 8. ما المضاف؟',['8','11','12','15'],1,'المجموع الجديد 4×8=32 والقديم 3×7=21، المضاف 11.']]},
+l7:{s:'ل',t:'التناظر اللفظي',e:'في التناظر لدينا زوج أول (أ : ب) ونبحث عن زوج ثانٍ له العلاقة نفسها. الخطوة الأهم: صغ العلاقة بجملة واضحة، مثل «ب مكان عمل أ» أو «أ أداة وظيفتها ب»، ثم جرّب الجملة على كل خيار.',x:'قلم : كتابة :: سكين : ؟  (قطع، مطبخ، حاد، خبز)',w:['1) العلاقة: القلم أداة وظيفتها الكتابة.','2) نطبّقها: السكين أداة وظيفتها حاليًا نبحث عنها.','3) الوظيفة هي القطع، فالجواب «قطع».'],alt:'استبعد الخيارات التي لا تحقق الجملة: «مطبخ» مكان وليس وظيفة، و«حاد» صفة، و«خبز» مادة.',
+p:[['طبيب : مستشفى :: معلم : ؟',['مدرسة','طالب','كتاب','سبورة'],0,'العلاقة: مكان عمل الشخص. الطبيب في المستشفى والمعلم في المدرسة.'],['جائع : طعام :: عطشان : ؟',['ماء','بحر','كوب','شرب'],0,'العلاقة: الحاجة وما يسدّها. الجائع يحتاج طعامًا والعطشان يحتاج ماءً.']],
+c:[['ساعة : وقت :: ميزان : ؟',['وزن','سكر','كيلو','تاجر'],0,'الساعة تقيس الوقت والميزان يقيس الوزن.'],['ثلج : بارد :: نار : ؟',['حار','دخان','حطب','ضوء'],0,'العلاقة: الشيء وصفته المميّزة. الثلج بارد والنار حارة.']]},
+l8:{s:'ل',t:'المفردة الشاذة وإكمال الجمل',e:'في المفردة الشاذة نبحث عن الكلمة التي لا تنتمي لمجموعة الباقي: لأي فئة تنتمي ثلاث منها؟ فالرابعة هي الشاذة. وفي إكمال الجملة نقرأ الجملة كاملة ونختار الكلمة التي تناسب المعنى وتتفق مع كلمات الربط مثل (لكن، لأن، لذلك).',x:'اختر الشاذة: تفاح، موز، جزر، برتقال',w:['1) نصنّف: تفاح وموز وبرتقال فواكه.','2) جزر خضار.','3) الشاذة: جزر.'],alt:'اسأل: ما الاسم الجامع؟ لو وجدت اسمًا يجمع ثلاثًا فقط فالرابعة هي الشاذة.',
+p:[['اختر الشاذة: أسد، نمر، فهد، حصان',['أسد','نمر','فهد','حصان'],3,'الأسد والنمر والفهد حيوانات مفترسة، والحصان عاشب.'],['اختر الشاذة: أحمر، أزرق، دائرة، أخضر',['أحمر','أزرق','دائرة','أخضر'],2,'الأحمر والأزرق والأخضر ألوان، والدائرة شكل.']],
+c:[['المناسب للفراغ: درس الطالب كثيرًا ____ نجح في الاختبار',['لكنه','لذلك','رغم','لولا'],1,'الدراسة سبب والنجاح نتيجة، فنحتاج كلمة تربط السبب بالنتيجة: «لذلك».'],['اختر الشاذة: رياض، جدة، دمام، نيل',['رياض','جدة','دمام','نيل'],3,'الرياض وجدة ودمام مدن، والنيل نهر.']]}};
+const PLQ=[['l1','47 + 38 = ؟',['85','75','84','95'],0],['l2','7 × 8 = ؟',['54','56','63','48'],1],['l3','1/2 + 1/4 = ؟',['3/4','2/6','1/6','2/4'],0],['l5','25% من 80 = ؟',['25','20','40','8'],1],['l7','كتاب : قراءة :: قلم : ؟',['كتابة','حبر','ورق','يد'],0],['l8','اختر الشاذة: كرسي، طاولة، سرير، تفاح',['كرسي','طاولة','سرير','تفاح'],3]];
+function nextLes(){const F=S.fd,td0=ORD.filter(id=>!F.done[id]&&!F.pass[id]),r=ORD.find(id=>F.rv[id]);if(r&&(F.sr||0)>=2)return{...LES[r],id:r};if(td0[0])return{...LES[td0[0]],id:td0[0]};return r?{...LES[r],id:r}:null}
+function opL(id){LS={m:'les',id,st:'e',f:null,rv:!!S.fd.rv[id]};go('learn')}
+function plStart(){LS={m:'pl',pi:0,pa:[],f:null};go('learn')}
+function learnGo(){if(!S.fd.pl){plStart();return}const n=nextLes();if(n)opL(n.id);else{LS={m:'home'};go('learn')}}
+function goNext(){const n=nextLes();if(n)opL(n.id);else{LS={m:'home'};render()}}
+function plA(j){const q=PLQ[LS.pi];LS.pa.push(j==q[3]);if(LS.pi<PLQ.length-1){LS.pi++;render();return}const F=S.fd;PLQ.forEach((x,i)=>{if(LS.pa[i])F.pass[x[0]]=1;else delete F.pass[x[0]]});F.pl={q:LS.pa.slice(0,4).filter(Boolean).length,v:LS.pa.slice(4).filter(Boolean).length,d:td()};save();LS={m:'home'};render()}
+function curQ(){const L=LES[LS.id],k=LS.st;return k[0]=='p'?L.p[+k[1]]:L.c[+k[1]]}
+function ansL(i){const L=LES[LS.id],q=curQ(),ok=i==q[2];LS.f={ok,i};S.ans.push({id:LS.id+LS.st,t:L.t,s:L.s,ok,d:td()});if(!ok)S.mis.push({id:null,q:q[0],mine:q[1][i],right:q[1][q[2]],e:q[3],t:L.t,s:L.s,type:'ضعف تأسيس',d:td(),rev:null,ok:false});save();render()}
+function nxL(){const k=LS.st,ok=LS.f.ok,F=S.fd;LS.f=null;
+ if(k=='p0')LS.st=ok?'c0':'p1';else if(k=='p1'){LS.st='c0';if(!ok)F.rv[LS.id]=1}
+ else if(k=='c0'){if(ok){F.done[LS.id]=1;delete F.rv[LS.id];LS.st='fin';F.sr=LS.rv?0:(F.sr||0)+1}else LS.st='c1'}
+ else if(k=='c1'){F.done[LS.id]=1;if(ok)delete F.rv[LS.id];else F.rv[LS.id]=1;LS.st='fin';F.sr=LS.rv?0:(F.sr||0)+1}
+ save();render()}
+function lesV(){const L=LES[LS.id],k=LS.st;let h=`<h1>${esc(L.t)}</h1><span class="tag">${L.s=='ك'?'كمي':'لفظي'}</span>`;
+ if(k=='e')return h+`<div class="card"><h2>الشرح من الصفر</h2><p>${esc(L.e)}</p></div><div class="card"><h2>مثال محلول</h2><p><b>${esc(L.x)}</b></p><ol>${L.w.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div><button onclick="LS.st='p0';render()">فهمت، جرّب سؤالًا</button><button class="g" onclick="LS={m:'home'};render()">رجوع</button>`;
+ if(k=='fin'){const rv=S.fd.rv[LS.id];return h+`<div class="card"><h2>${rv?'نكمل ونرجع لهذا الدرس لاحقًا':'أحسنت! أتقنت الدرس ✅'}</h2><p class="mu">${rv?'ما ثبّت الدرس بعد، وهذا طبيعي. سنعيد عرضه عليك بعد درسين، وأخطاؤك محفوظة في دفتر الأخطاء.':'جاهز للدرس التالي.'}</p><button onclick="goNext()">الدرس التالي</button><button class="g" onclick="LS={m:'home'};render()">المسار</button></div>`}
+ const q=curQ(),f=LS.f;h+=`<div class="card"><span class="tag">${k[0]=='p'?'تدريب':'تحقق من الفهم'} ${+k[1]+1}/2</span><p style="font-size:1.1rem">${esc(q[0])}</p>`+q[1].map((t,i)=>`<button class="opt ${f&&i==q[2]?'c':''} ${f&&!f.ok&&i==f.i?'x':''}" ${f?'disabled':''} onclick="ansL(${i})">${esc(t)}</button>`).join('');
+ if(f)h+=(f.ok?`<p style="color:var(--ok)"><b>صح!</b> ${esc(q[3])}</p>`:`<p><b>لماذا خطأ؟</b> ${esc(q[3])}</p>${k[1]=='0'?`<p><b>نعيد الشرح بطريقة ثانية:</b> ${esc(L.alt)}</p>`:''}`)+`<button onclick="nxL()">التالي</button>`;
+ return h+'</div>'}
+function plV(){const i=LS.pi,q=PLQ[i];return`<h1>تحديد المستوى</h1><div class="card"><span class="tag">${i+1}/${PLQ.length}</span><p style="font-size:1.1rem">${esc(q[1])}</p>${q[2].map((t,j)=>`<button class="opt" onclick="plA(${j})">${esc(t)}</button>`).join('')}<button class="opt" onclick="plA(-1)">لا أعرف</button></div>`}
+V.learn=()=>{const F=S.fd;if(LS.m=='pl')return plV();if(LS.m=='les')return lesV();
+ let h=`<h1>علّمني من الصفر</h1><p class="mu">دروس تأسيس أصلية داخل التطبيق (ليست من اختبار رسمي ولا من أي دورة). لا تحتاج كتبًا ولا مصادر، وتعمل بدون ذكاء اصطناعي.</p>`;
+ if(!F.pl)return h+`<div class="card"><h2>نحدد مستواك أولًا</h2><p>6 أسئلة قصيرة ومتدرجة. اختر «لا أعرف» بدون حرج؛ هذا يساعدنا نبدأ من المكان الصح.</p><button onclick="plStart()">ابدأ تحديد المستوى</button></div>`;
+ const nx=nextLes();h+=`<p class="mu">نتيجة التحديد: كمي ${F.pl.q}/4، لفظي ${F.pl.v}/2</p>`+(nx?`<div class="card"><h2>الدرس التالي</h2><p><span class="tag">${nx.s=='ك'?'كمي':'لفظي'}</span>${esc(nx.t)}</p><button onclick="opL('${nx.id}')">ابدأ الدرس</button></div>`:`<div class="card"><h2>أنهيت مسار التأسيس 🎉</h2><p class="mu">تقدر تراجع أي درس أو تكمل مع تبويب «المدرس».</p></div>`);
+ return h+`<div class="card"><h2>المسار</h2>`+ORD.map(id=>`<p>${F.done[id]?(F.rv[id]?'🔁':'✅'):(F.pass[id]?'✅':'⬜')} ${esc(LES[id].t)} <button class="g" onclick="opL('${id}')">${F.done[id]||F.pass[id]?'راجع':'افتح'}</button></p>`).join('')+`</div><button class="g" onclick="plStart()">أعد تحديد المستوى</button>`};
+function smart(){if(S.zero){if(!S.fd.pl){plStart();return}const n=nextLes();if(n){if(!T.run&&!T.acc){T.run=true;T.t0=Date.now()}opL(n.id);return}}const nt=nextTask();if(nt)startNow(nt.s);else learnGo()}
+function qPlace(){if(!S.fd.pl){plStart();return}Q.sel='ك';nextQ();go('tutor')}
+async function aiChk(){AIS=3;render();try{const sm=await claude.use('sample');if(!sm)throw 0;const r=await sm('أجب بكلمة واحدة: تم',{cache:false});AIS=r&&r.text?1:2}catch(e){AIS=2}render()}
+function hero(){const st=['لم يُتحقّق من الاتصال بعد','متصل — تم التحقق للتوّ','غير متاح الآن — الدروس والأسئلة تعمل بدونه','جارٍ التحقق…'][AIS];
+ return`<section class="hero"><span class="ai">✦ مدعوم بالذكاء الاصطناعي AI</span><div class="orb">✦</div><h1>مدرّبك الذكي لاختبار القدرات</h1><p>خطة تتكيّف مع مستواك، شرح يناسبك، وتدريب ذكي يساعدك تتقدم خطوة بخطوة.</p><button onclick="smart()">ابدأ جلستك الذكية</button><button class="g2" onclick="$('#how').scrollIntoView({behavior:'smooth'})">اكتشف كيف يعمل</button><p style="margin-top:10px;font-size:.85rem">حالة الذكاء الاصطناعي: ${st} <button class="g2" style="padding:3px 10px" onclick="aiChk()">تحقق</button></p></section>
+<button class="zero" onclick="learnGo()">علّمني من الصفر</button>
+<div class="card"><h2>✦ مدربك الذكي</h2><p>أنا مدربك الذكي، أساعدك تفهم أخطاءك وأختار لك الخطوة التالية حسب مستواك.</p><button class="g" onclick="qPlace()">${S.fd.pl?'نبدأ بسؤال كمي لنقوّي مستواك؟':'نبدأ بأسئلة لتحديد مستواك؟'}</button><button class="g" onclick="go('chat')">تحدّث مع المدرب</button></div>
+<div class="fx"><div><b>خطة تتكيّف مع مستواك</b><br><span class="mu">من موعدك ووقتك وأيامك.</span></div><div><b>شرح وتحليل للأخطاء</b><br><span class="mu">نحدّد سبب كل خطأ ونعيده لك.</span></div><div><b>تدريب يتطور مع تقدمك</b><br><span class="mu">الصعوبة ترتفع بعد النجاح.</span></div></div>
+<div class="card" id="how"><h2>كيف يعمل التخصيص؟</h2><ol><li>تحديد مستواك بأسئلة قصيرة متدرجة.</li><li>خطة تُبنى من موعد اختبارك ووقتك وأيامك ومستواك، وتُعاد هيكلتها لما تتغير ظروفك.</li><li>كل خطأ يُسجّل بسببه ويعود لك في اختبار الأخطاء.</li><li>في المدرس ترتفع الصعوبة بعد 3 إجابات صحيحة وتنخفض بعد خطأين.</li><li>دروس «علّمني من الصفر» تعيد الشرح بطريقة ثانية عند الخطأ، وترجع للدرس الصعب لاحقًا.</li><li>المحادثة الذكية تستخدم Claude عند توفره، وبدونه تبقى الدروس والأسئلة عاملة.</li></ol></div>`}
+const T0=V.today;V.today=()=>(EDIT||!S.plan.length)?T0():hero()+T0();
+function cur(){return(T.acc+(T.run?Date.now()-T.t0:0))/1000}
+function endS(){const s=cur();T.run=false;T.acc=0;if(s>=60){S.sess.push({d:td(),sec:Math.round(s),subj:T.subj,lesson:T.lesson});T.sum=`سجّلنا ${fmt(s)} في ${T.subj}${T.lesson?' (درس: '+esc(T.lesson)+')':''}. الآن حل سؤالين مع المدرس لتتأكد من الفهم.`}else T.sum='الجلسة أقل من دقيقة فلم تُسجَّل.';save();render()}
+const RI=(a,b)=>a+Math.random()*(b-a+1)|0,PK=a=>a[Math.random()*a.length|0],SH=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let GN=0;
+function mk(tp,l,q,c,w,h,e){c=String(c);const o=[...new Set(w.map(String))].filter(x=>x!==c),f=+c;let k=1;while(o.length<3&&!isNaN(f)&&k<40){const x=String(f+(k%2?1:-1)*Math.ceil(k/2));if(x!==c&&!o.includes(x)&&+x>=0)o.push(x);k++}const a=SH(o.slice(0,3).concat(c));return['g'+(++GN)+Date.now().toString(36),'ك',tp,l,q,a,a.indexOf(c),h,e]}
+const GEN={
+'العمليات الحسابية':()=>{const P='العمليات الحسابية',k=RI(0,2);let a=RI(12,480),b=RI(12,390);
+if(k==0)return mk(P,1,`${a} + ${b} = ؟`,a+b,[a+b+10,a+b-10,a+b+100],'اجمع الآحاد أولًا وانتبه للحمل.',`${a}+${b}=${a+b}.`);
+if(k==1){if(a<b)[a,b]=[b,a];return mk(P,1,`${a} − ${b} = ؟`,a-b,[a-b+10,a-b-10,a-b+100],'ابدأ من الآحاد واقترض عند الحاجة.',`${a}−${b}=${a-b}.`)}
+a=RI(3,19);b=RI(3,19);return mk(P,2,`${a} × ${b} = ؟`,a*b,[a*b+a,a*b-b,a*b+10],'جزّئ أحد العددين إلى عشرات وآحاد.',`${a}×${b}=${a*b}.`)},
+'الضرب والقسمة':()=>{const P='الضرب والقسمة',a=RI(12,99),b=RI(3,9);return RI(0,1)?mk(P,2,`${a} × ${b} = ؟`,a*b,[a*b+b,a*b-a,a*b+10],'اضرب العشرات ثم الآحاد واجمعهما.',`${a}×${b}=${a*b}.`):mk(P,1,`${a*b} ÷ ${b} = ؟`,a,[a+1,a-1,a+10],`فكّر: أي عدد × ${b} = ${a*b}؟`,`${a}×${b}=${a*b} إذن الناتج ${a}.`)},
+'الكسور':()=>{const P='الكسور';if(RI(0,1)){const d=PK([2,3,4,5,6,8,10]),n=RI(1,d-1),k=RI(2,9),N=d*k,c=n*k;return mk(P,2,`${n}/${d} من ${N} = ؟`,c,[c+k,c-k,N-c],`اقسم ${N} على ${d} ثم اضرب في ${n}.`,`${N}÷${d}=${k}، ${k}×${n}=${c}.`)}const d=PK([5,7,11,13]),a=RI(1,(d-1)>>1),b=RI(1,d-1-a),c=`${a+b}/${d}`;return mk(P,1,`${a}/${d} + ${b}/${d} = ؟`,c,[`${a+b}/${2*d}`,`${a*b}/${d}`,`${a+b+1}/${d}`,`${Math.abs(a-b)}/${d}`],'المقامات متساوية: اجمع البسطين وأبقِ المقام.',`${a}+${b}=${a+b} فالناتج ${c}.`)},
+'النسب':()=>{const P='النسب',a=RI(1,5),k=RI(2,9);let b=RI(1,7);if(b==a)b=a+1;return RI(0,1)?mk(P,2,`نسبة الأولاد إلى البنات ${a} : ${b}، وعدد الطلاب ${(a+b)*k}. كم عدد الأولاد؟`,a*k,[b*k,a*k+k,a+b],`اقسم ${(a+b)*k} على مجموع الأجزاء ${a+b} ثم اضرب في ${a}.`,`${(a+b)*k}÷${a+b}=${k}، ${k}×${a}=${a*k}.`):mk(P,1,`إذا كان ${a} : ${b} = ${a*k} : س فإن س = ؟`,b*k,[b+k,a*k+b,b*k+k],`الحد الأول ضُرب في ${k} فاضرب الثاني في ${k} أيضًا.`,`${b}×${k}=${b*k}.`)},
+'النسبة المئوية':()=>{const P='النسبة المئوية',p=PK([5,10,15,20,25,30,40,50,75]),N=PK([40,60,80,120,160,200,240,400]),c=p*N/100;return RI(0,1)?mk(P,1,`${p}% من ${N} = ؟`,c,[c+p,c*2,N-c],`${p}% تعني ${p}/100، فاضرب ${N} فيها.`,`${N}×${p}÷100=${c}.`):mk(P,2,`${c} تمثل كم بالمئة من ${N}؟`,p,[p+5,p*2,Math.max(p-5,1)],`النسبة = الجزء ÷ الكل × 100.`,`${c}÷${N}×100=${p}%.`)},
+'المتوسط':()=>{const P='المتوسط',n=PK([3,4,5]);let a=Array.from({length:n-1},()=>RI(4,30));const s=a.reduce((x,y)=>x+y,0);a.push(n-s%n+n*RI(0,1));const m=a.reduce((x,y)=>x+y,0)/n;a=SH(a);return mk(P,2,`ما متوسط الأعداد: ${a.join('، ')}؟`,m,[m+1,m-1,m+2],'اجمع الأعداد ثم اقسم على عددها.',`المجموع ${m*n} ÷ ${n} = ${m}.`)},
+'المسائل اللفظية':()=>{const P='المسائل اللفظية';if(RI(0,1)){const a=RI(3,9),p=RI(4,15),t=a*p,x=t+PK([10,20,30,50]);return mk(P,2,`اشترى سامي ${a} دفاتر سعر الواحد ${p} ريالًا، ودفع ${x} ريالًا. كم الباقي له؟`,x-t,[x+t,t,x-t+p],'احسب الثمن الكلي أولًا ثم اطرحه مما دفع.',`${a}×${p}=${t}، ثم ${x}−${t}=${x-t}.`)}const v=PK([40,50,60,70,80,90]),h=RI(2,6);return mk(P,1,`تسير سيارة بسرعة ${v} كم/ساعة. كم تقطع في ${h} ساعات؟`,v*h,[v+h,v*h+v,v*h-v],'المسافة = السرعة × الزمن.',`${v}×${h}=${v*h} كم.`)},
+'الهندسة':()=>{const P='الهندسة',a=RI(3,15),b=RI(2,12),k=RI(0,2);if(k==0)return mk(P,1,`مستطيل طوله ${a+b} وعرضه ${b}. ما مساحته؟`,(a+b)*b,[a+2*b,2*(a+2*b),(a+b)*b+b],'المساحة = الطول × العرض.',`${a+b}×${b}=${(a+b)*b}.`);if(k==1)return mk(P,2,`مستطيل طوله ${a+b} وعرضه ${b}. ما محيطه؟`,2*(a+2*b),[(a+b)*b,a+2*b,2*(a+2*b)+2],'المحيط = 2 × (الطول + العرض).',`2×(${a+b}+${b})=${2*(a+2*b)}.`);const e=2*a;return mk(P,2,`مثلث قاعدته ${e} وارتفاعه ${b+2}. ما مساحته؟`,a*(b+2),[e*(b+2),a+b+2,a*(b+2)+a],'مساحة المثلث = ½ × القاعدة × الارتفاع.',`½×${e}×${b+2}=${a*(b+2)}.`)},
+'البيانات':()=>{const P='البيانات',a=Array.from({length:5},()=>RI(2,40)),s=SH(a),mx=Math.max(...a),mn=Math.min(...a);if(RI(0,1))return mk(P,1,`ما مدى الأعداد: ${s.join('، ')}؟`,mx-mn,[mx,mx+mn,mx-mn+2],'المدى = أكبر قيمة − أصغر قيمة.',`${mx}−${mn}=${mx-mn}.`);const md=a.slice().sort((x,y)=>x-y)[2];return mk(P,2,`ما وسيط الأعداد: ${s.join('، ')}؟`,md,[mx,mn,Math.round(a.reduce((x,y)=>x+y,0)/5)],'رتّب الأعداد تصاعديًا وخذ الأوسط.',`بعد الترتيب يكون الأوسط ${md}.`)},
+'الاحتمالات':()=>{const P='الاحتمالات',t=PK([4,5,7,8,9,10,12,15,20]),g=(x,y)=>y?g(y,x%y):x;let r;do r=RI(1,t-1);while(g(r,t)!=1);const R=r==1?'كرة حمراء واحدة':r+' كرات حمراء',Bl=t-r==1?'كرة زرقاء واحدة':(t-r)+' كرات زرقاء';if(RI(0,1)){const c=`${r}/${t}`;return mk(P,2,`في كيس ${R} و${Bl}. ما احتمال سحب كرة حمراء؟`,c,[`${t-r}/${t}`,`${r}/${t-r}`,`${r+1}/${t}`,`1/${t}`],'الاحتمال = عدد الحالات المناسبة ÷ عدد كل الحالات.',`${r} من ${t} فالاحتمال ${c}.`)}const c=`${t-r}/${t}`;return mk(P,3,`في كيس ${R} و${Bl}. ما احتمال أن تكون الكرة المسحوبة ليست حمراء؟`,c,[`${r}/${t}`,`${t-r}/${r}`,`${t-r+1}/${t}`,`1/${t}`],'الكرة ليست حمراء يعني أنها زرقاء.',`الكرات الزرقاء ${t-r} من ${t} فالاحتمال ${c}.`)}};
+function nbl(){return Q.run&&Q.run.i>=Q.run.list.length?'عرض النتيجة':'السؤال التالي'}
+function startS(){const sel=Q.sel,n=Q.n||10,seen=new Set(S.seen||[]),isK=sel=='ك',isL=sel=='ل',bank=B.filter(x=>isK||isL?x[1]==sel:x[2]==sel),out=[],tx=new Set(),add=x=>{if(out.length<n&&!tx.has(x[4])){tx.add(x[4]);out.push(x)}};
+SH(bank.filter(x=>!seen.has(x[4]))).forEach(add);
+const tps=isK?QT.filter(t=>GEN[t]):GEN[sel]?[sel]:[];
+for(let i=0;tps.length&&out.length<n&&i<n*40;i++)add(GEN[tps[i%tps.length]]());
+SH(bank.filter(x=>seen.has(x[4]))).forEach(add);
+S.seen=(S.seen||[]).concat(out.map(x=>x[4])).slice(-400);
+Q.run={list:SH(out),i:0,ok:0,want:n,short:out.length<n,fin:false};save();nextQ()}
+
+function nextQ(){if(Q.run&&!Q.run.fin){const r=Q.run;if(r.i>=r.list.length){r.fin=true;Q.cur=null;save();render();return}Q.cur=r.list[r.i++];Q.tries=0;Q.off=[];Q.st='ask';render();return}Q.run=null;let pool=B.filter(x=>Q.sel=='ك'||Q.sel=='ل'?x[1]==Q.sel:x[2]==Q.sel);
+ const wk=S.mis.filter(m=>!m.ok&&m.s==Q.sel).map(m=>m.t);if(wk.length&&Math.random()<.5){const p=pool.filter(x=>wk.includes(x[2]));if(p.length)pool=p}
+ const rc=S.ans.slice(-8).map(a=>a.id);let p=pool.filter(x=>!rc.includes(x[0]));if(!p.length)p=pool;
+ const L=x=>(S.lvl[x[2]]||{l:1}).l,e=p.filter(x=>x[3]==L(x));
+ Q.cur=e.length?e[Math.random()*e.length|0]:p.slice().sort((a,b)=>Math.abs(a[3]-L(a))-Math.abs(b[3]-L(b)))[0];Q.tries=0;Q.off=[];Q.st='ask';render()}
+function lv(q,r){const o=S.lvl[q[2]]||(S.lvl[q[2]]={l:1,c:0,w:0});if(r){o.c++;o.w=0;if(o.c>=3){o.l=Math.min(3,o.l+1);o.c=0}}else{o.w++;o.c=0;if(o.w>=2){o.l=Math.max(1,o.l-1);o.w=0}}}
+function mast(id){S.mis.forEach(m=>{if(m.id==id&&!m.ok){m.ok=true;m.rev=td()}})}
+function ans(i){const q=Q.cur;if(Q.st!='ask')return;const r=i==q[6];
+ if(!Q.tries){S.ans.push({id:q[0],t:q[2],s:q[1],ok:r,d:td()});lv(q,r);Q.mine=i;if(r){mast(q[0]);if(Q.run)Q.run.ok++}}
+ if(r)Q.st=Q.tries?'type':'ok';else{Q.off.push(i);if(Q.tries)Q.st='type';Q.tries++}
+ save();render()}
+function pt(k){const q=Q.cur;S.mis=S.mis.filter(m=>!(m.id==q[0]&&!m.ok));S.mis.push({id:q[0],q:q[4],mine:q[5][Q.mine],right:q[5][q[6]],e:q[8],t:q[2],s:q[1],type:ET[k],d:td(),rev:null,ok:false});Q.st='fin';save();render()}
+function addM(){const q=$('#mq').value.trim();if(!q)return;S.mis.push({id:null,q,mine:$('#mm').value,right:$('#mr').value,e:'',t:$('#mt').value||'غير محدد',s:'',type:$('#me').value,d:td(),rev:null,ok:false});save();render()}
+function quiz(){const it=S.mis.filter(m=>!m.ok).sort(()=>Math.random()-.5).slice(0,5);M=it.length?{it,i:0,res:[],shown:null}:{it:[],i:0,res:[],shown:null};render()}
+function quizV(){if(!M.it.length)return'<div class="card"><p>لا توجد أخطاء غير متقنة لاختبارك فيها.</p></div>';
+ if(M.i>=M.it.length){const g=M.res.filter(x=>x).length;return`<div class="card"><h2>نتيجة الاختبار</h2><p>${g} من ${M.it.length}. ${g==M.it.length?'تحسنت في هذه المهارات.':g?'تحسن جزئي؛ كرّر الاختبار لاحقًا.':'لم تتحسن بعد؛ ارجع للمدرس وأعد التأسيس.'}</p><button onclick="M=null;render()">إغلاق</button></div>`}
+ const m=M.it[M.i],q=B.find(x=>x[0]==m.id);let h=`<div class="card"><span class="tag">${M.i+1}/${M.it.length}</span><p>${esc(m.q)}</p>`;
+ if(q)h+=q[5].map((t,i)=>`<button class="opt ${M.shown!=null&&i==q[6]?'c':''}" ${M.shown!=null?'disabled':''} onclick="qa(${i})">${esc(t)}</button>`).join('');
+ else if(M.shown==null)h+=`<p class="mu">الصحيحة: ${esc(m.right||'غير مدخلة')}</p><button onclick="qs(true)">حليتها صح</button><button class="g" onclick="qs(false)">ما زلت أخطئ</button>`;
+ if(M.shown!=null)h+=`<p>${M.shown?'صحيح ✅':'ليس بعد ❌'} ${esc(m.e||'')}</p><button onclick="M.i++;M.shown=null;render()">التالي</button>`;
+ return h+'</div>'}
+function qa(i){const m=M.it[M.i],q=B.find(x=>x[0]==m.id);qs(i==q[6])}
+function qs(r){const m=M.it[M.i];M.shown=r;M.res.push(r);m.rev=td();if(r)m.ok=true;save();render()}
+function addL(){const n=$('#ln').value.trim();if(!n)return;S.lib.push({s:$('#ls').value,name:n,url:$('#lu').value.trim(),page:$('#lp').value,note:$('#lo').value,level:+$('#lv').value,done:false});save();render()}
+function imp(){try{const o=JSON.parse($('#im').value);if(!Array.isArray(o.sess)||!Array.isArray(o.ans))throw 0;S=Object.assign(S,o);save();render()}catch(e){toast('النسخة غير صالحة. تأكد من لصق النص كاملًا.')}}
+setInterval(()=>{const e=$('#tm');if(e)e.textContent=fmt(cur())},500);
+setInterval(()=>{if(!document.hidden){S.app=(S.app||0)+10;save()}},10000);
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كيف يعمل عز AI — مدرب القدرات</title>
+<meta name="claude:search" content="شرح بصري بالعربية لطريقة عمل تطبيق «عز AI»، مدرب اختبار القدرات: مراحل التعلم، أقسام التطبيق العشرة، الخطة اليومية، ومتابعة الأخطاء. صفحة تعريفية بتصميم أخضر هادئ تدعم الوضعين الفاتح والداكن.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f4;--sf:#fff;--tx:#14231c;--mu:#5b6b63;--ac:#0d6b4f;--ac2:#e6f2ec;--bd:#d5e0da;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--sf:#18231d;--tx:#e8f1ec;--mu:#9bb0a5;--ac:#4cc79b;--ac2:#1d3329;--bd:#2a3c33;--on:#0f1713}}
+:root[data-theme="dark"]{--bg:#0f1713;--sf:#18231d;--tx:#e8f1ec;--mu:#9bb0a5;--ac:#4cc79b;--ac2:#1d3329;--bd:#2a3c33;--on:#0f1713}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.8 Tajawal,Tahoma,sans-serif}
+main{max-width:860px;margin:auto;padding:18px 16px 40px}
+h1{font-size:1.9rem;line-height:1.3;margin:8px 0;font-weight:800}
+h2{font-size:1.3rem;margin:34px 0 4px;font-weight:800}
+.mu{color:var(--mu);margin:0 0 14px}
+.hero{background:var(--ac2);border:1px solid var(--bd);border-radius:20px;padding:26px 20px;text-align:center}
+.orb{width:64px;height:64px;border-radius:50%;background:var(--ac);color:var(--on);display:grid;place-items:center;font-size:1.9rem;margin:0 auto 10px}
+.btn{display:inline-block;background:var(--ac);color:var(--on);text-decoration:none;font-weight:800;border-radius:12px;padding:11px 22px;margin-top:8px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;position:relative}
+.step{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:14px 10px;text-align:center;position:relative}
+.step .n{width:28px;height:28px;border-radius:50%;background:var(--ac);color:var(--on);font-weight:800;display:grid;place-items:center;margin:0 auto 6px}
+.step .i{font-size:1.9rem}.step b{display:block}.step span{font-size:.88rem;color:var(--mu);line-height:1.5;display:block}
+.loop{margin-top:8px;text-align:center;color:var(--ac);font-weight:700;border:2px dashed var(--ac);border-radius:14px;padding:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:12px}
+.card .i{font-size:1.6rem}.card b{display:block}.card span{font-size:.88rem;color:var(--mu);line-height:1.5;display:block}
+.mock{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ac)}
+.tm{font-size:2.4rem;font-weight:800;color:var(--ac);direction:ltr;text-align:center}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-radius:14px;overflow:hidden;border:1px solid var(--bd)}
+.tl div{padding:12px 10px;background:var(--sf);text-align:center}.tl div:nth-child(2){background:var(--ac2)}.tl div:nth-child(3){background:var(--ac);color:var(--on)}
+.tl b{display:block}.tl span{font-size:.86rem;line-height:1.5;display:block}
+.priv{display:flex;gap:12px;align-items:center;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px}.priv .i{font-size:2rem}
+@media(max-width:620px){.flow{grid-template-columns:1fr 1fr}.mock{grid-template-columns:1fr}h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="orb" aria-hidden="true">✦</div>
+<h1>عز AI — مدربك الذكي لاختبار القدرات</h1>
+<p class="mu">خطة تتكيّف مع مستواك، شرح يناسبك، وتدريب خطوة بخطوة. هذي الصفحة تشرح لك كيف يشتغل التطبيق قبل ما تبدأ.</p>
+<a class="btn" href="index.html">افتح التطبيق</a>
+</section>
+
+<h2>رحلتك في أربع خطوات</h2>
+<p class="mu">كل يوم تمشي على نفس الدورة، وتتحسن فيها نقاط ضعفك تدريجيًا.</p>
+<div class="flow">
+<div class="step"><div class="n">1</div><div class="i" aria-hidden="true">🎯</div><b>حدّد مستواك</b><span>اختبار قصير يعرّف التطبيق من وين تبدأ</span></div>
+<div class="step"><div class="n">2</div><div class="i" aria-hidden="true">📖</div><b>تعلّم الدرس</b><span>شرح من الصفر ثم مثال محلول</span></div>
+<div class="step"><div class="n">3</div><div class="i" aria-hidden="true">✍️</div><b>تدرّب واختبر</b><span>أسئلة مع مؤقت وتلميحات عند الحاجة</span></div>
+<div class="step"><div class="n">4</div><div class="i" aria-hidden="true">🔁</div><b>راجع أخطاءك</b><span>كل غلطة تنحفظ وترجع لك للمراجعة</span></div>
+</div>
+<div class="loop">↻ الأخطاء تعود لك في الدروس والمراجعة حتى تتقنها</div>
+
+<h2>شكل شاشتك اليومية</h2>
+<p class="mu">تفتح التطبيق فتشوف مهام يومك، وتقدمك، ومؤقت الدراسة.</p>
+<div class="mock" role="img" aria-label="مثال توضيحي لشاشة اليوم: مهام، شريط تقدم، ومؤقت">
+<div>
+<b>مهام اليوم</b>
+<div class="bar"><i style="width:60%"></i></div>
+<div style="font-size:.9rem;color:var(--mu)">✅ درس الكسور · ✅ تدريب كمي · ⬜ مراجعة الأخطاء</div>
+</div>
+<div><div class="tm">25:00</div><div style="text-align:center;font-size:.9rem;color:var(--mu)">مؤقت الجلسة</div></div>
+</div>
+
+<h2>أقسام التطبيق</h2>
+<p class="mu">عشرة أقسام في الشريط السفلي، وهذا دور كل واحد.</p>
+<div class="grid">
+<div class="card"><div class="i" aria-hidden="true">🏠</div><b>اليوم</b><span>مهمتك التالية وتقرير صريح عن يومك</span></div>
+<div class="card"><div class="i" aria-hidden="true">📖</div><b>تعلّم</b><span>دروس الكمي مرتبة من التأسيس</span></div>
+<div class="card"><div class="i" aria-hidden="true">🧑‍🏫</div><b>المدرس</b><span>أسئلة تدريب مع تصحيح وشرح</span></div>
+<div class="card"><div class="i" aria-hidden="true">💬</div><b>محادثة</b><span>اسأل مدربك الذكي عن أي نقطة</span></div>
+<div class="card"><div class="i" aria-hidden="true">⏱️</div><b>المؤقت</b><span>ابدأ جلسة وسجّل وقت دراستك</span></div>
+<div class="card"><div class="i" aria-hidden="true">❌</div><b>الأخطاء</b><span>قائمة أخطائك ونقاط ضعفك</span></div>
+<div class="card"><div class="i" aria-hidden="true">📈</div><b>التقدم</b><span>تقرير آخر 7 أيام</span></div>
+<div class="card"><div class="i" aria-hidden="true">🗓️</div><b>الخطة</b><span>أيام المرحلة والأسبوع القادم</span></div>
+<div class="card"><div class="i" aria-hidden="true">📚</div><b>المصادر</b><span>أضف كتبك وروابطك وتابعها</span></div>
+<div class="card"><div class="i" aria-hidden="true">⚙️</div><b>الإعدادات</b><span>وقت الدراسة، نسخة احتياطية، خصوصية</span></div>
+</div>
+
+<h2>مراحل الخطة</h2>
+<p class="mu">تبدأ بالتأسيس، ثم تدريب مكثف، وتنتهي بمحاكاة الاختبار.</p>
+<div class="tl">
+<div><b>تأسيس</b><span>دروس من الصفر وأمثلة</span></div>
+<div><b>تدريب</b><span>أسئلة ومعالجة الضعف</span></div>
+<div><b>محاكاة</b><span>اختبار كامل ثم مراجعة الأخطاء</span></div>
+</div>
+
+<h2>بياناتك</h2>
+<div class="priv"><div class="i" aria-hidden="true">🔒</div><div>تقدمك وأخطاؤك تنحفظ في متصفحك أنت فقط، ولا يشوفها أحد غيرك. تقدر تاخذ نسخة احتياطية من الإعدادات.</div></div>
+
+<p style="text-align:center"><a class="btn" href="index.html">ابدأ الآن</a></p>
+</main>
+</body>
+</html>
